@@ -1,0 +1,33 @@
+# Local sample data and report state
+/private/
+/inputs/
+**/bam_checks/
+*.bam
+*.bai
+*.cram
+*.crai
+*.csi
+*.vcf
+*.vcf.gz
+*.bcf
+*.fastq
+*.fastq.gz
+*.fq
+*.fq.gz
+*.fa
+*.fasta
+*.fai
+*.tbi
+
+# Machine settings and environment
+.env
+.env.*
+*.env
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+*.log
+.DS_Store
+._*
