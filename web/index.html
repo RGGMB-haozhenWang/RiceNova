@@ -1,0 +1,184 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <meta name="theme-color" content="#f7faf9">
+  <title>RiceNova v3 · 水稻育种工作台</title>
+  <link rel="icon" type="image/svg+xml" href="assets/logo.svg">
+  <link rel="stylesheet" href="styles.css">
+  <script defer src="charts.js"></script>
+  <script defer src="app.js"></script>
+</head>
+<body>
+<header class="topbar">
+  <div class="wrap bar">
+    <a class="brand" href="#chat"><img src="assets/logo.svg" width="42" height="42" alt="">RiceNova<span>v3</span></a>
+    <nav aria-label="工作台">
+      <a href="#chat"><i data-icon="chat"></i>对话查询</a>
+      <a href="#genes"><i data-icon="dna"></i>基因与证据</a>
+      <a href="#breed"><i data-icon="grid"></i>育种查表</a>
+      <a href="#reports"><i data-icon="report"></i>材料体检</a>
+      <i id="indicator" aria-hidden="true"></i>
+    </nav>
+    <details id="settings">
+      <summary><i class="status-dot"></i><span id="engine">本地引擎</span><i data-icon="down"></i></summary>
+      <div class="card pop">
+        <label>对话引擎<select id="mode"><option value="local">本地引擎</option><option value="qwen">Qwen</option></select></label>
+        <div id="qwenFields" hidden>
+          <label>服务地址<input id="url" value="http://127.0.0.1:11434/v1"></label>
+          <label>模型<input id="model" value="qwen2.5:7b"></label>
+        </div>
+        <p id="engineHint">问题由本地知识库和分型面板回答。</p>
+        <div class="row"><button id="ping"><i data-icon="pulse"></i>测试连接</button><small id="pingResult" role="status"></small></div>
+      </div>
+    </details>
+  </div>
+</header>
+<main class="wrap">
+  <section id="chat" aria-label="对话查询">
+    <div class="intro">
+      <img class="hero" src="assets/hero-rice-genome.svg" width="760" height="180" alt="从 MSU7 变异轨道，经三级分型证据，到育种报告">
+      <h1>想查哪个基因或材料？</h1>
+      <p id="scope">正在核验本地知识库…</p>
+    </div>
+    <div id="answer" role="log" aria-live="polite" aria-label="对话记录"></div>
+    <form id="ask">
+      <textarea rows="2" id="query" aria-label="输入查询" placeholder="输入基因、材料编号或筛选条件…" required maxlength="1000"></textarea>
+      <div class="row">
+        <button type="button" id="newChat" class="ghost" title="清空当前对话"><i data-icon="compose"></i>新对话</button>
+        <button type="button" id="examples" class="ghost" aria-expanded="false" aria-controls="demos"><i data-icon="spark"></i>示例</button>
+        <span class="grow"></span><small class="hint">Enter 发送 · Shift + Enter 换行</small>
+        <button class="primary" aria-label="发送查询" id="send"><i data-icon="up"></i></button>
+      </div>
+    </form>
+    <div id="demos"></div>
+  </section>
+
+  <section id="genes" hidden>
+    <div class="page-head"><h1>基因与证据</h1><div class="architecture"></div></div>
+    <div class="switch">
+      <button data-view="library"><i data-icon="book"></i>V2.1 知识库 <small id="inventory"></small></button>
+      <button data-view="panel"><i data-icon="plot"></i>表型分布面板 <small>模拟演示</small></button>
+    </div>
+    <div id="library">
+      <div id="browse">
+        <div id="kpis" class="card"></div>
+        <article class="card catalog">
+          <div class="row">
+            <label class="search grow"><i data-icon="search"></i><input type="search" id="search" placeholder="基因、MSU / RAP 编号、性状或 DOI" aria-label="检索知识库"></label>
+            <div class="row downloads" id="quickDownloads"></div>
+          </div>
+          <div class="row filter-line"><span class="muted">文献层级</span><div id="tiers" class="row pills"></div>
+            <span class="grow"></span><label class="toggle"><input type="checkbox" id="bed">仅看含 BAM BED 位点 <span id="bedCount"></span></label>
+          </div>
+          <div class="row filter-line"><span class="muted">变异类型</span><div id="vclass" class="row pills"></div>
+            <span class="grow"></span><small id="resultCount" role="status"></small></div>
+          <div id="results"></div>
+        </article>
+      </div>
+      <div id="evidence"></div>
+    </div>
+    <div id="panel" hidden>
+      <div id="genePills"></div>
+      <div id="plot"></div>
+    </div>
+  </section>
+
+  <section id="breed" hidden>
+    <div class="page-head"><h1>育种查表</h1></div>
+    <div class="switch">
+      <button data-work="stack"><i data-icon="layers"></i>多基因聚合与群体筛选</button>
+      <button data-work="compare"><i data-icon="compare"></i>双亲互补对照</button>
+      <button data-work="importer"><i data-icon="upload"></i>同事 6 列观测表导入检查</button>
+    </div>
+    <div id="stack">
+      <form class="card" id="stackForm">
+        <div class="row"><h2>目标等位型</h2><span class="badge">模拟面板</span></div>
+        <div class="columns">
+          <div>
+            <div id="targets"></div>
+            <button type="button" class="ghost" id="add"><i data-icon="plus"></i>添加基因</button>
+          </div>
+          <label>限定样本编号 <small>可选，留空使用全部材料</small>
+            <textarea id="ids" rows="3" placeholder="粘贴编号，用换行、逗号或空格分隔"></textarea>
+          </label>
+        </div>
+        <div class="row"><small>选择 1–4 个基因，查看同时携带全部目标型的材料。</small><span class="grow"></span>
+          <button class="primary"><i data-icon="filter"></i>筛选材料</button></div>
+      </form>
+      <div id="stackResult"></div>
+    </div>
+    <div id="compare" hidden>
+      <form class="card row" id="pair">
+        <label class="grow">亲本 A<select id="left"></select></label>
+        <button type="button" id="swap" aria-label="交换双亲"><i data-icon="swap"></i></button>
+        <label class="grow">亲本 B<select id="right"></select></label>
+        <button class="primary"><i data-icon="compare"></i>对照分型</button>
+      </form>
+      <div id="comparison"></div>
+    </div>
+    <div id="importer" hidden>
+      <form id="parse" class="card">
+        <div class="row"><h2>导入观测表</h2><span class="grow"></span><button type="button" id="example"><i data-icon="file"></i>载入示例</button></div>
+        <p>必填列为编号、性状、基因、染色体、基因型和表现型（兼容“表型”）。可附位点、试验编号。</p>
+        <label id="dropZone">
+          <i data-icon="upload"></i><strong>拖放文件至此，或点击选择</strong>
+          <small id="filename">支持 UTF-8 编码的 TSV、CSV 或 TXT</small>
+          <input type="file" id="file" accept=".csv,.tsv,.txt" aria-label="上传观测表">
+        </label>
+        <textarea id="observations" rows="6" placeholder="也可直接粘贴带表头的数据，使用制表符或逗号分隔" aria-label="粘贴观测表" required></textarea>
+        <button class="primary"><i data-icon="check"></i>检查并关联证据</button>
+      </form>
+      <div id="parsed"></div>
+    </div>
+  </section>
+
+  <section id="reports" hidden>
+    <div class="page-head"><h1>材料体检</h1><div class="architecture"></div></div>
+    <div class="row source-row">
+      <div class="switch">
+        <button data-source="checks"><i data-icon="report"></i>已检 BAM 亲本 <span class="badge E1">实测</span></button>
+        <button data-source="demo"><i data-icon="layers"></i>虚拟演示面板 <span class="badge">模拟</span></button>
+      </div>
+      <span class="grow"></span><button id="refresh"><i data-icon="refresh"></i>刷新</button>
+    </div>
+    <details id="custom" class="card">
+      <summary><i data-icon="compose"></i>自定义亲本输入 <small>模拟面板定义</small><span class="grow"></span><i data-icon="down"></i></summary>
+      <form id="customForm">
+        <div class="row">
+          <label class="grow">材料编号<input id="customId" value="CUSTOM-01" maxlength="160"></label>
+          <label class="grow">名称<input id="customName" value="自定义亲本" maxlength="160"></label>
+          <button id="sampleCalls" type="button"><i data-icon="spark"></i>载入演示数据</button>
+        </div>
+        <p>每个基因可录入多层证据，优先采用通过质控的最高层级。留空保留缺测，仅本次计算。</p>
+        <div id="callEditor"></div>
+        <details id="advanced">
+          <summary>高级 JSON/文本输入</summary>
+          <p>展开时按下方输入生成报告。可填位点 JSON 对象，或每行填写位点 ID、GT、DP、GQ，用空格或制表符分隔。收起后使用上方选项。</p>
+          <textarea id="calls" rows="6" spellcheck="false" aria-label="位点分型 JSON 或文本" placeholder="GS3_CV_16733441  1/1  24  45"></textarea>
+        </details>
+        <div class="row"><span class="grow"></span><button class="primary" id="generate"><i data-icon="report"></i>生成报告</button></div>
+      </form>
+    </details>
+    <div class="row report-tools">
+      <select id="sample" aria-label="选择材料" hidden></select>
+      <span class="grow"></span><div id="exports" class="row downloads"></div>
+    </div>
+    <div id="report"></div>
+  </section>
+</main>
+<template id="architecture">
+  <details>
+    <summary><i data-icon="layers"></i>查看证据层级架构图<i data-icon="down"></i></summary>
+    <div class="card architecture-card">
+      <div class="plot-scroll"><img src="assets/evidence-architecture.svg" width="760" height="150" alt="V2.1 文献 T1–T4 与个体分型 E1–E3、E0 的独立层级"></div>
+      <p>个体分型独立于文献层级。E1 本身不能证明因果关系。短变异要求 DP ≥ 8、GQ ≥ 20，缺失型 PAV 另核验深度比。</p>
+    </div>
+  </details>
+</template>
+<div id="tip" role="tooltip" hidden></div>
+<div id="error" role="alert" hidden></div>
+<div id="toast" role="status" hidden></div>
+</body>
+</html>

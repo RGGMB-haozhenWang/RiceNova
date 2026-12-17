@@ -1,0 +1,148 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 180" role="img" aria-labelledby="title desc">
+  <title id="title">RiceNova · From MSU7 to a verified breeding report</title>
+  <desc id="desc">SNP、InDel 和 PAV 变异沿基因组排列。依次核对 E1 目标事件、E2 标签位点、E3 单倍型证据，再生成育种报告。</desc>
+  <defs>
+    <linearGradient id="jade" x1="0" x2=".9" y1="0" y2="1">
+      <stop stop-color="#27aa91"/><stop offset="1" stop-color="#08655e"/>
+    </linearGradient>
+    <linearGradient id="leaf" x1="0" x2=".8" y1="0" y2="1">
+      <stop stop-color="#90d6b1"/><stop offset=".55" stop-color="#34a68c"/><stop offset="1" stop-color="#05665d"/>
+    </linearGradient>
+    <linearGradient id="husk" x1="0" x2="1" y1=".15" y2=".9">
+      <stop stop-color="#ffedac"/><stop offset=".52" stop-color="#e5ba56"/><stop offset="1" stop-color="#b47b20"/>
+    </linearGradient>
+    <linearGradient id="mist" x1="0" x2="0" y1="0" y2="1">
+      <stop stop-color="white"/><stop offset="1" stop-color="#f0faf7"/>
+    </linearGradient>
+    <linearGradient id="sea"><stop stop-color="#c6ede1"/><stop offset="1" stop-color="#92d7c9"/></linearGradient>
+    <radialGradient id="fade"><stop stop-color="white"/><stop offset=".68" stop-color="white"/><stop offset="1" stop-color="black"/></radialGradient>
+    <pattern id="grid" patternUnits="userSpaceOnUse" width="16" height="16">
+      <path d="M0 16V0H16" fill="none" stroke="#a4cdc7" stroke-width=".8"/>
+      <circle r="1.3" fill="#94c7bc"/>
+    </pattern>
+    <mask id="haze"><ellipse cx="380" cy="86" rx="380" ry="86" fill="url(#fade)"/></mask>
+    <g id="kernel">
+      <path d="M0 0C-2 5-5 10-.5 16C5 12 5 4 0 0Z" fill="url(#husk)" stroke="#bc8d37" stroke-width=".55"/>
+      <path d="M.2 2Q2 8-.5 15" fill="none" stroke="#fff2bb" stroke-width=".9"/>
+    </g>
+    <g id="ear">
+      <path d="M3 116C3 56 18-9 67 3Q85 8 90 29M13 44Q37-2 67 19Q76 26 76 39M7 74Q26 18 55 36Q66 42 66 54M20 29Q30 22 50 22M35 11Q51 10 55 15M65 3Q77 4 79 19M29 36Q46 30 51 47" fill="none" stroke="#b38e39" stroke-width="1.35" stroke-linecap="round"/>
+      <use href="#kernel" transform="translate(88 22) rotate(-15)"/>
+      <use href="#kernel" transform="translate(83 13) rotate(11) scale(.91)"/>
+      <use href="#kernel" transform="translate(77 8) rotate(-48) scale(.91)"/>
+      <use href="#kernel" transform="translate(73 6) rotate(12) scale(.9)"/>
+      <use href="#kernel" transform="translate(63 2) rotate(-10) scale(.85)"/>
+      <use href="#kernel" transform="translate(54 2) rotate(-29) scale(.85)"/>
+      <use href="#kernel" transform="translate(45 4) rotate(-28) scale(.8)"/>
+      <use href="#kernel" transform="translate(35 9) rotate(-32) scale(.87)"/>
+      <use href="#kernel" transform="translate(27 17) rotate(-19) scale(.82)"/>
+      <use href="#kernel" transform="translate(50 13) rotate(-29)"/>
+      <use href="#kernel" transform="translate(61 16) rotate(-20)"/>
+      <use href="#kernel" transform="translate(72 24) rotate(-29) scale(.89)"/>
+      <use href="#kernel" transform="translate(76 34) rotate(5)"/>
+      <use href="#kernel" transform="translate(69 23) rotate(8)"/>
+      <use href="#kernel" transform="translate(53 22) rotate(-21) scale(.88)"/>
+      <use href="#kernel" transform="translate(43 22) rotate(-19) scale(.76)"/>
+      <use href="#kernel" transform="translate(36 24) rotate(-18) scale(.75)"/>
+      <use href="#kernel" transform="translate(65 49) rotate(-5)"/>
+      <use href="#kernel" transform="translate(58 38) rotate(-6) scale(.83)"/>
+      <use href="#kernel" transform="translate(51 35) rotate(3) scale(.88)"/>
+      <use href="#kernel" transform="translate(44 35) rotate(14) scale(.87)"/>
+      <use href="#kernel" transform="translate(35 36) rotate(15) scale(.81)"/>
+      <use href="#kernel" transform="translate(28 40) rotate(7) scale(.83)"/>
+    </g>
+    <g id="route" fill="none" stroke="#559e92" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round">
+      <circle cx="0" cy="0" r="2.6" fill="white"/>
+      <path d="M3 0H51" stroke-dasharray="3 4"/><path d="M46-5l6 5-6 5"/>
+    </g>
+    <path id="spark" d="M0-7Q0 0 6 0Q0 0 0 7Q0 0-6 0Q0 0 0-7Z" fill="#d5ad52"/>
+    <filter id="lift" x="-40%" y="-30%" width="180%" height="170%">
+      <feDropShadow dx="0" dy="4" stdDeviation="4" flood-color="#154c42" flood-opacity=".12"/>
+    </filter>
+  </defs>
+  <rect width="760" height="173" fill="url(#grid)" mask="url(#haze)" opacity=".68"/>
+  <g fill="none" stroke-linecap="round">
+    <path d="M6 134H754" stroke="#c4dfd8" stroke-dasharray="1 5"/>
+    <path d="M10 132Q59 90 121 129T264 136M543 131Q625 111 752 132M634 130Q688 100 754 125" stroke="#a8d8c8" stroke-width=".9"/>
+  </g>
+  <!-- A drooping rice panicle, with separate awns, flag leaf and sheath. -->
+  <g transform="translate(41 21) rotate(4)">
+    <use href="#ear" transform="scale(.88 .93)"/>
+    <path d="M4 113Q8 55-33 26Q-11 56 4 113M5 114Q14 57 54 49Q25 64 5 114" fill="url(#leaf)"/>
+    <path d="M4 114Q-6 81-35 71Q-9 68 4 114M8 115Q28 80 63 87Q28 89 8 115" fill="#6cbaa0"/>
+    <path d="M3 108Q-6 59-25 36M7 109Q23 65 46 53M2 108Q-13 78-30 73" fill="none" stroke="#d6f5db" stroke-width=".8"/>
+  </g>
+  <g font-family="Arial, Helvetica, sans-serif" text-anchor="middle">
+    <!-- MSU7 reference ruler and event glyphs. -->
+    <g transform="translate(114 0)">
+      <path d="M0 92H158" stroke="#479a90" stroke-width="2"/>
+      <g fill="url(#jade)">
+        <rect x="6" y="85" width="34" height="14" rx="2"/><rect x="56" y="85" width="21" height="14" rx="2"/>
+        <rect x="97" y="85" width="48" height="14" rx="2"/>
+      </g>
+      <path d="m45 89 4 3-4 3m39-6 4 3-4 3m65-6 4 3-4 3" stroke="#16796c" stroke-width="1.5" fill="none"/>
+      <path d="M1 112H158m-157-4v10m12-7v4m12-4v4m12-4v4m12-4v4m12-4v4m12-7v10m12-7v4m12-4v4m12-4v4m12-4v4m12-4v4m12-4v4m12-7v10" stroke="#8fb3ac"/>
+      <g font-size="12" font-weight="600">
+        <g fill="#0f766e">
+          <text x="22" y="35">SNP</text>
+          <path d="M22 50V88" stroke="#0f766e" stroke-width="1.6"/><circle cx="22" cy="49" r="5" stroke="#fff" stroke-width="1.5"/>
+        </g>
+        <g fill="#346cae">
+          <text x="68" y="53">InDel</text>
+          <path d="M68 67V88" stroke="#346cae" stroke-width="1.6"/><path d="m68 60 6 6-6 6-6-6Z" stroke="white" stroke-width="1.4"/>
+          <rect x="65" y="83" width="6" height="18" rx="1"/>
+        </g>
+        <g fill="#a77020">
+          <text x="123" y="30">PAV</text>
+          <path d="M123 46V77M109 83V77H137V83" fill="none" stroke="#c89b3c" stroke-width="1.6"/>
+          <rect x="118" y="39" width="10" height="10" rx="2" fill="#d6a342" stroke="white" stroke-width="1.4"/>
+          <rect x="109" y="85" width="28" height="14" fill="#fae8ba" stroke="#bd8b32" stroke-dasharray="3 2"/>
+        </g>
+      </g>
+    </g>
+    <use href="#route" x="284" y="81"/>
+    <!-- Three independent levels, narrowing in priority order. -->
+    <g filter="url(#lift)" stroke-width="1">
+      <path d="M352 28Q350 24 355 24H509Q514 24 512 28L497 52H367Z" fill="url(#jade)" stroke="#0f766e"/>
+      <path d="M368 60H496L481 86H383Z" fill="url(#sea)" stroke="#60baa5"/>
+      <path d="M385 94H479L466 119Q465 121 462 121H402Q399 121 398 119Z" fill="#e4f7ef" stroke="#85c7b6"/>
+    </g>
+    <path d="M357 28H507M373 63H491M390 97H474" stroke="white" opacity=".5" stroke-linecap="round"/>
+    <g font-size="12.5" font-weight="600" fill="#115e59">
+      <text x="432" y="43" fill="white">E1 · Causal</text>
+      <text x="432" y="78">E2 · Locus</text>
+      <text x="432" y="111" font-size="10.4">E3 · Haplotype</text>
+    </g>
+    <use href="#route" x="513" y="81"/>
+    <g transform="translate(719 46) scale(-.74 .77) rotate(-6)">
+      <use href="#ear"/>
+    <path d="M4 116Q8 45-39 17Q-9 55 4 116M7 115Q20 66 57 58Q27 75 7 115" fill="url(#leaf)"/>
+    <path d="M3 111Q-5 48-32 24M9 106Q26 75 50 61" fill="none" stroke="#d6f5db" stroke-width=".85"/>
+      <path d="M4 116Q-11 75-41 72Q-4 67 4 116" fill="#6cbda5"/>
+    </g>
+    <!-- Bound folio, miniature distribution and verification seal. -->
+    <g transform="translate(582 18)">
+      <rect x="9" y="4" width="79" height="104" rx="7" fill="#cce9e1" stroke="#79bcae" transform="rotate(8 48 56)"/>
+      <g filter="url(#lift)">
+        <rect x="0" y="4" width="81" height="107" rx="7" fill="url(#mist)" stroke="#4c998c" stroke-width="1.4"/>
+        <rect x="21" width="39" height="10" rx="4" fill="url(#jade)"/>
+        <path d="M14 24H46M14 33H64M14 41H56" stroke="#b2d6cd" stroke-linecap="round" stroke-width="3"/>
+        <path d="M14 24H40" stroke="#258b7d" stroke-width="3.5" stroke-linecap="round"/>
+        <g fill="#8cd4c2">
+          <rect x="15" y="70" width="8" height="16" rx="1.6"/><rect x="28" y="60" width="8" height="26" rx="1.6" fill="#19877a"/>
+          <rect x="41" y="66" width="8" height="20" rx="1.6" fill="#e5b85e"/><rect x="54" y="52" width="8" height="34" rx="1.6"/>
+        </g>
+        <path d="M12 87H65M14 96H41" stroke="#86bcae" stroke-linecap="round" stroke-width="1.5"/>
+        <circle cx="78" cy="93" r="21" fill="url(#jade)" stroke="#f5fffa" stroke-width="3"/>
+        <path d="m69 93 6 6 12-13" fill="none" stroke="white" stroke-width="3.5" stroke-linecap="round" stroke-linejoin="round"/>
+      </g>
+    </g>
+    <use href="#spark" x="560" y="37"/><use href="#spark" transform="translate(540 113) scale(.65)"/>
+    <use href="#spark" transform="translate(310 42) scale(.7)"/>
+    <g fill="#345b59" font-size="13" font-weight="600" letter-spacing=".15">
+      <text x="193" y="158">MSU7 Genome Track</text>
+      <text x="432" y="158">3-Tier Evidence</text>
+      <text x="632" y="158">Verified Breeding Report</text>
+    </g>
+  </g>
+</svg>

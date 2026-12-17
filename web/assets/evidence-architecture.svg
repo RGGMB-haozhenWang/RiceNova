@@ -1,0 +1,46 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 150" role="img" aria-labelledby="title desc">
+  <title id="title">文献证据与个体分型的独立层级</title>
+  <desc id="desc">V2.1 按文献证据分为 T1 到 T4。个体分型按 E1、E2、E3 优先级选用通过质控的证据，均未通过时保留 E0 未定型。</desc>
+  <defs>
+    <linearGradient id="paper"><stop stop-color="#eff5ff"/><stop offset="1" stop-color="#f8fafe"/></linearGradient>
+    <linearGradient id="mint"><stop stop-color="#e6f7f4"/><stop offset="1" stop-color="#f5faf9"/></linearGradient>
+    <path id="next" d="m0-4 4 4-4 4" fill="none" stroke="#839f9e" stroke-width="1.6" stroke-linejoin="round"/>
+    <rect id="tile" width="122" height="52" rx="8" fill="#fff"/>
+  </defs>
+  <rect x="1" y="2" width="758" height="68" rx="12" fill="url(#paper)" stroke="#dce5f0"/>
+  <rect x="1" y="80" width="758" height="68" rx="12" fill="url(#mint)" stroke="#cee9e2"/>
+  <g fill="none" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M19 26Q26 23 32 28Q38 23 45 26V45Q38 42 32 47Q26 42 19 45ZM32 28V47" stroke="#4773a4"/>
+    <path d="M22 101C22 116 42 112 42 127M42 101C42 116 22 112 22 127M24 106H40M24 122H40M28 110H36M28 118H36" stroke="#0f766e"/>
+  </g>
+  <g font-family="system-ui, PingFang SC, Microsoft YaHei, sans-serif">
+    <g fill="#0f172a" font-size="14" font-weight="650">
+      <text x="56" y="32">V2.1 文献证据</text><text x="56" y="110">个体分型证据</text>
+    </g>
+    <g fill="#475569" font-size="11.5">
+      <text x="56" y="51">基因定义与效应</text><text x="56" y="129">DP / GQ 质控</text>
+    </g>
+    <g stroke="#c9daed">
+      <use href="#tile" x="184" y="10"/><use href="#tile" x="324" y="10"/>
+      <use href="#tile" x="464" y="10"/><use href="#tile" x="604" y="10"/>
+    </g>
+    <g stroke="#b2dbd1">
+      <use href="#tile" x="184" y="88"/><use href="#tile" x="324" y="88"/>
+      <use href="#tile" x="464" y="88"/><use href="#tile" x="604" y="88" stroke="#cbd5e1"/>
+    </g>
+    <g text-anchor="middle" font-size="12" fill="#334155">
+      <g font-size="14" font-weight="700" fill="#365e92">
+        <text x="245" y="31">T1</text><text x="385" y="31">T2</text><text x="525" y="31">T3</text><text x="665" y="31">T4</text>
+      </g>
+      <text x="245" y="50">DNA 定义与效应</text><text x="385" y="50">已定义，效应待核</text>
+      <text x="525" y="50">自然变异线索</text><text x="665" y="50">功能扰动</text>
+      <g font-weight="700" fill="#0f766e" font-size="13">
+        <text x="245" y="109">E1 · 因果变异</text><text x="385" y="109">E2 · 标签位点</text>
+        <text x="525" y="109">E3 · 单倍型</text><text x="665" y="109" fill="#475569">E0 · 未定型</text>
+      </g>
+      <text x="245" y="128">G_direct</text><text x="385" y="128">G_chip</text>
+      <text x="525" y="128">G_projected</text><text x="665" y="128">unknown</text>
+    </g>
+    <use href="#next" x="313" y="114"/><use href="#next" x="453" y="114"/><use href="#next" x="593" y="114"/>
+  </g>
+</svg>

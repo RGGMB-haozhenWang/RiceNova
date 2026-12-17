@@ -1,0 +1,25 @@
+[Unit]
+Description=RiceNova v3 flat-file parent reports (internal only)
+After=network.target
+
+[Service]
+Type=simple
+User=ricenova
+Group=ricenova
+WorkingDirectory=/srv/ricenova/app
+Environment=PYTHONDONTWRITEBYTECODE=1
+Environment=RICENOVA_STATE_DIR=/srv/ricenova/private
+Environment=RICENOVA_V21_DIR=/srv/ricenova/app/data/v21_kb
+Environment=RICENOVA_PRODUCTION=1
+EnvironmentFile=-/etc/ricenova.env
+ExecStart=/bin/bash /srv/ricenova/app/deploy/start_local.sh
+UMask=0077
+Restart=on-failure
+RestartSec=5
+NoNewPrivileges=true
+PrivateTmp=true
+ProtectSystem=strict
+ReadWritePaths=/srv/ricenova/private
+
+[Install]
+WantedBy=multi-user.target

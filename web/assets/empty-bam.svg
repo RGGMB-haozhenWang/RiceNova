@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 260 146" role="img" aria-labelledby="title">
+  <title id="title">等待检查的基因组与放大镜</title>
+  <defs>
+    <linearGradient id="paper" x1="0" x2=".3" y1="0" y2="1">
+      <stop stop-color="white"/><stop offset="1" stop-color="#f5fbf9"/>
+    </linearGradient>
+    <linearGradient id="glass" x1="0" x2=".8" y1="0" y2="1">
+      <stop stop-color="#fff"/><stop offset="1" stop-color="#c7eee6"/>
+    </linearGradient>
+    <pattern id="ticks" width="10" height="8" patternUnits="userSpaceOnUse">
+      <path d="M1 1v6M6 3v4" stroke="#adcfc8"/>
+    </pattern>
+  </defs>
+  <ellipse cx="126" cy="77" rx="107" ry="57" fill="#e6f7f4"/>
+  <rect x="41" y="35" width="149" height="94" rx="10" fill="#bbddd5" transform="rotate(-6 115 82)"/>
+  <rect x="43" y="24" width="150" height="95" rx="10" fill="url(#paper)" stroke="#71ac9e" stroke-width="1.5"/>
+  <path d="M57 41H89" stroke="#4b9a8a" stroke-width="4" stroke-linecap="round"/>
+  <path d="M57 49H107M57 103H134" stroke="#c0d9d6" stroke-width="3" stroke-linecap="round"/>
+  <path d="M55 76H174" stroke="#5f998e" stroke-width="2"/>
+  <path fill="#48aa98" d="M62 70h24v12H62zM94 70h13v12H94zM115 70h31v12H115z"/>
+  <path d="M76 76V60m46 16V55" stroke="#b5852c" stroke-width="1.5"/>
+  <g fill="#c89b3c"><circle cx="76" cy="60" r="3"/><circle cx="122" cy="55" r="3"/></g>
+  <rect x="56" y="88" width="105" height="8" fill="url(#ticks)"/>
+  <path d="m195 95 31 31" stroke="#105e59" stroke-width="12" stroke-linecap="round"/>
+  <path d="m206 103 18 18" stroke="#338c7d" stroke-width="2.5" stroke-linecap="round"/>
+  <circle cx="171" cy="71" r="37" fill="url(#glass)" stroke="#0f766e" stroke-width="5.5"/>
+  <path d="M144 65Q149 45 170 44" fill="none" stroke="white" stroke-width="5" stroke-linecap="round"/>
+  <circle cx="171" cy="71" r="18" fill="#0f766e"/>
+  <path d="m162 71 6 6 12-13" fill="none" stroke="white" stroke-linecap="round" stroke-linejoin="round" stroke-width="3"/>
+  <path d="M216 12q0 10 9 10-9 0-9 10 0-10-9-10 9 0 9-10M27 36q0 6 6 6-6 0-6 6 0-6-6-6 6 0 6-6" fill="#c89b3c"/>
+</svg>

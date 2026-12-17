@@ -31,3 +31,13 @@ __pycache__/
 *.log
 .DS_Store
 ._*
+
+# Keep knowledge tables, all generated panels and input worksets local.
+/data/
+/261209QTNs/
+*.tsv
+*.csv
+*.bed
+*.xlsx
+*.sqlite*
+*.db
