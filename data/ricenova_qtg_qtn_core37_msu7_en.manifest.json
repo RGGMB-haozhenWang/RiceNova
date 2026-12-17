@@ -1,0 +1,35 @@
+{
+  "output_file": "data/ricenova_qtg_qtn_core37_msu7_en.txt",
+  "output_sha256": "6cd0ab22819d44fe6c69682ae9af9e5612d31b46ec0e9fa73f5eca5176ac343a",
+  "language": "Academic English (0 CJK characters verified)",
+  "reference_genome": "IRGSP-1.0 / MSU7 (1-based inclusive)",
+  "columns": [
+    "QTG",
+    "Trait",
+    "Function",
+    "MSU_ID",
+    "Chr",
+    "Position",
+    "Ref",
+    "Hap",
+    "Strand",
+    "Target_Interval_MSU7",
+    "Region_Type",
+    "BAM_Merge_Note"
+  ],
+  "counts": {
+    "total_rows": 511,
+    "prior_477_genes": 477,
+    "core37_markers_covered": 37,
+    "core37_distinct_rows_added": 34,
+    "region_types": {
+      "causal_site": 3,
+      "prior_site": 17,
+      "gene_interval": 418,
+      "haplotype_sites": 20,
+      "unmapped": 36,
+      "cluster_or_pav_interval": 13,
+      "qtl_anchor_interval": 4
+    }
+  }
+}

@@ -1,1 +1,4 @@
+# Preserve frozen data byte for byte on every platform.
+/261209QTNs/** -text
+/data/** -text
 *.sh text eol=lf

@@ -1,0 +1,89 @@
+{
+  "release_dir": "261209QTNs",
+  "reference_genome": "IRGSP-1.0 / MSU7 (1-based Pos in TXT; 0-based [start, end) with end-start==len(REF) in BED)",
+  "counts": {
+    "total_unique_genes": 158,
+    "total_txt_rows": 941,
+    "exact_qtn_sites_total": 830,
+    "by_variant_class": {
+      "SNP": 789,
+      "PAV": 9,
+      "InDel": 32
+    },
+    "genes_by_variant_class": {
+      "SNP": 138,
+      "InDel": 26,
+      "PAV": 9,
+      "Haplotype": 18
+    },
+    "explicit_haplotype_definitions": 111,
+    "explicit_haplotype_qtgs": 18,
+    "fasta_verified_match": 830,
+    "fasta_mismatch": 0,
+    "offset_1bp_corrections_applied": 5
+  },
+  "offset_1bp_corrections": [
+    {
+      "qtg": "GL7",
+      "chrom": "Chr7",
+      "orig_pos1": 24669234,
+      "corrected_pos1": 24669233,
+      "ref_len": 12,
+      "source": "Local180"
+    },
+    {
+      "qtg": "Hd1",
+      "chrom": "Chr6",
+      "orig_pos1": 9338005,
+      "corrected_pos1": 9338004,
+      "ref_len": 3,
+      "source": "Local180"
+    },
+    {
+      "qtg": "Hd1",
+      "chrom": "Chr6",
+      "orig_pos1": 9338221,
+      "corrected_pos1": 9338220,
+      "ref_len": 5,
+      "source": "Local180"
+    },
+    {
+      "qtg": "DEP1/qPE9-1",
+      "chrom": "Chr9",
+      "orig_pos1": 16415008,
+      "corrected_pos1": 16415007,
+      "ref_len": 638,
+      "source": "Local180"
+    },
+    {
+      "qtg": "qLTG3-1",
+      "chrom": "Chr3",
+      "orig_pos1": 220112,
+      "corrected_pos1": 220111,
+      "ref_len": 72,
+      "source": "Local180"
+    }
+  ],
+  "files": {
+    "defined_qtns_msu7_en.txt": {
+      "path": "261209QTNs/defined_qtns_msu7_en.txt",
+      "sha256": "254d1fdf0ee64e7d73dbec90531c0b9e8f4cd5191f5ee5266492e981b168e142"
+    },
+    "defined_qtns_msu7.bed": {
+      "path": "261209QTNs/defined_qtns_msu7.bed",
+      "sha256": "c60f6988365fb034a6bcf234341feadbccf2a14d2e682c6a794e0a61896a699a"
+    },
+    "defined_haplotypes_msu7.tsv": {
+      "path": "261209QTNs/defined_haplotypes_msu7.tsv",
+      "sha256": "2aec63f9e6bf0abcb45e1792de6bf306357863c53b26b1596a205c881a91781e"
+    },
+    "REPORT_180_vs_RiceNavi.md": {
+      "path": "261209QTNs/REPORT_180_vs_RiceNavi.md",
+      "sha256": "e22564bfa6127d72dab0101a5605385b1158d7f203ef4f5cb8cbf6daaa5ce1df"
+    }
+  },
+  "bam_commands": {
+    "depth_all_defined_qtns": "samtools depth -a -b 261209QTNs/defined_qtns_msu7.bed <sample.sorted.bam>",
+    "depth_mapq20_unique": "samtools depth -a -Q 20 -b 261209QTNs/defined_qtns_msu7.bed <sample.sorted.bam>"
+  }
+}

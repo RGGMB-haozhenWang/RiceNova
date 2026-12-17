@@ -1,0 +1,133 @@
+{
+  "release": "riceflux_v21",
+  "source_release_id": "20261216T214200.135790+0800",
+  "source_directory": "data/v21_kb",
+  "identity_link_policy": "Exact registered MSU/RAP IDs only; symbols are search aliases, never cross-dataset joins.",
+  "files": {
+    "riceflux_v21_gene_index.tsv": {
+      "source_path": "data/v21_kb/riceflux_v21_gene_index.tsv",
+      "sha256": "8d0cfe737e7293e09023b873d1aa1ec03b5666937fc5ddc30d6570dae4adca6f",
+      "bytes": 272526,
+      "rows": 1207,
+      "columns": [
+        "QTG",
+        "source_gene_id",
+        "MSU_ID",
+        "riceflux_gene_id",
+        "identity_note",
+        "n_rows",
+        "full_input_rows",
+        "file",
+        "Evidence_Tier",
+        "Variation_Origin",
+        "Definition_Count",
+        "Component_Count",
+        "Effect_Count",
+        "Traits",
+        "Source_DOI",
+        "Review_Gap"
+      ],
+      "embedded_newline_cells": 0,
+      "tier_counts": {
+        "T1": 92,
+        "T2": 192,
+        "T3": 265,
+        "T4": 658
+      }
+    },
+    "riceflux_v21_qtn_prior_table.tsv": {
+      "source_path": "data/v21_kb/riceflux_v21_qtn_prior_table.tsv",
+      "sha256": "6fee7cbc7cba0c627580b19ba7516dcfacd0c1cc72af2bab6ebf179506cf8d30",
+      "bytes": 1726901,
+      "rows": 4013,
+      "columns": [
+        "QTG",
+        "Trait",
+        "Function",
+        "MSU_ID",
+        "Chr",
+        "Position",
+        "Ref",
+        "Hap",
+        "Source_DOI",
+        "RAP_ID",
+        "Evidence_Tier",
+        "Variation_Origin",
+        "Evidence_Grade",
+        "Definition_Kind",
+        "Assembly",
+        "Panel_Status",
+        "Review_Gap"
+      ],
+      "embedded_newline_cells": 3,
+      "tier_counts": {
+        "T1": 3556,
+        "T2": 192,
+        "T3": 265
+      }
+    },
+    "riceflux_v21_haplotype_effects.tsv": {
+      "source_path": "data/v21_kb/riceflux_v21_haplotype_effects.tsv",
+      "sha256": "705c8a52edc2838a93e35851ffee257aa67c3d723ea915bf0daeb7ad508d124a",
+      "bytes": 709567,
+      "rows": 2137,
+      "columns": [
+        "gene_id",
+        "definition_id",
+        "marker_state",
+        "label",
+        "trait_id",
+        "trait",
+        "direction",
+        "judgment",
+        "basis",
+        "effect",
+        "context",
+        "locator",
+        "doi",
+        "rice6044_context",
+        "quantitative_effects",
+        "control_definition_id",
+        "control_label",
+        "evidence_tier",
+        "evidence_grade",
+        "variation_origin"
+      ],
+      "embedded_newline_cells": 3,
+      "tier_counts": {
+        "T1": 173,
+        "T2": 33,
+        "T3": 479,
+        "T4": 1452
+      }
+    },
+    "riceflux_v21_effect_sizes.tsv": {
+      "source_path": "data/v21_kb/riceflux_v21_effect_sizes.tsv",
+      "sha256": "4931dbfd02f00bdd2902b3d889d9886da2c8cdeb7e67884981353141a27ab89a",
+      "bytes": 625501,
+      "rows": 2137,
+      "columns": [
+        "gene_id",
+        "claim_key",
+        "trait_id",
+        "doi",
+        "label",
+        "trait",
+        "comparison",
+        "source_target_value",
+        "source_control_value",
+        "source_unit",
+        "absolute_difference",
+        "absolute_difference_unit",
+        "absolute_difference_basis",
+        "relative_change_pct",
+        "relative_change_basis",
+        "locator",
+        "note",
+        "coverage_status"
+      ],
+      "embedded_newline_cells": 3,
+      "tier_counts": {}
+    }
+  }
+}

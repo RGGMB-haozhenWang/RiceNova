@@ -1,0 +1,842 @@
+[
+  {
+    "sample_id": "RN-P01",
+    "name": "明恢模拟1号 (MH-Sim1)",
+    "subpopulation": "Indica",
+    "is_parent": true,
+    "role_note": "高产大穗恢复系亲本（虚拟）"
+  },
+  {
+    "sample_id": "RN-P02",
+    "name": "珍汕模拟97B (ZS-Sim97B)",
+    "subpopulation": "Indica",
+    "is_parent": true,
+    "role_note": "经典早熟宽粒保持系亲本（虚拟）"
+  },
+  {
+    "sample_id": "RN-P03",
+    "name": "日本晴模拟系 (Nip-Sim)",
+    "subpopulation": "Japonica",
+    "is_parent": true,
+    "role_note": "参考背景短圆粒粳稻亲本（虚拟）"
+  },
+  {
+    "sample_id": "RN-P04",
+    "name": "华占模拟系 (HZ-Sim)",
+    "subpopulation": "Indica",
+    "is_parent": true,
+    "role_note": "广适优质长粒骨干亲本（虚拟）"
+  },
+  {
+    "sample_id": "RN-P05",
+    "name": "9311模拟系 (9311-Sim)",
+    "subpopulation": "Indica",
+    "is_parent": true,
+    "role_note": "两系法核心父本（虚拟）"
+  },
+  {
+    "sample_id": "RN-P06",
+    "name": "特青模拟系 (TQ-Sim)",
+    "subpopulation": "Indica",
+    "is_parent": true,
+    "role_note": "高产多穗供体亲本（虚拟）"
+  },
+  {
+    "sample_id": "RN-P07",
+    "name": "武运粳模拟系 (WYJ-Sim)",
+    "subpopulation": "Japonica",
+    "is_parent": true,
+    "role_note": "太湖流域优质粳稻亲本（虚拟）"
+  },
+  {
+    "sample_id": "RN-P08",
+    "name": "广陆矮模拟系 (GLA-Sim)",
+    "subpopulation": "Aus",
+    "is_parent": true,
+    "role_note": "早熟抗逆特色种质亲本（虚拟）"
+  },
+  {
+    "sample_id": "RN-L001",
+    "name": "私域品系 RN-L001",
+    "subpopulation": "Indica",
+    "is_parent": false,
+    "role_note": "Indica 虚拟群体品系"
+  },
+  {
+    "sample_id": "RN-L002",
+    "name": "私域品系 RN-L002",
+    "subpopulation": "Indica",
+    "is_parent": false,
+    "role_note": "Indica 虚拟群体品系"
+  },
+  {
+    "sample_id": "RN-L003",
+    "name": "私域品系 RN-L003",
+    "subpopulation": "Indica",
+    "is_parent": false,
+    "role_note": "Indica 虚拟群体品系"
+  },
+  {
+    "sample_id": "RN-L004",
+    "name": "私域品系 RN-L004",
+    "subpopulation": "Indica",
+    "is_parent": false,
+    "role_note": "Indica 虚拟群体品系"
+  },
+  {
+    "sample_id": "RN-L005",
+    "name": "私域品系 RN-L005",
+    "subpopulation": "Indica",
+    "is_parent": false,
+    "role_note": "Indica 虚拟群体品系"
+  },
+  {
+    "sample_id": "RN-L006",
+    "name": "私域品系 RN-L006",
+    "subpopulation": "Indica",
+    "is_parent": false,
+    "role_note": "Indica 虚拟群体品系"
+  },
+  {
+    "sample_id": "RN-L007",
+    "name": "私域品系 RN-L007",
+    "subpopulation": "Indica",
+    "is_parent": false,
+    "role_note": "Indica 虚拟群体品系"
+  },
+  {
+    "sample_id": "RN-L008",
+    "name": "私域品系 RN-L008",
+    "subpopulation": "Indica",
+    "is_parent": false,
+    "role_note": "Indica 虚拟群体品系"
+  },
+  {
+    "sample_id": "RN-L009",
+    "name": "私域品系 RN-L009",
+    "subpopulation": "Indica",
+    "is_parent": false,
+    "role_note": "Indica 虚拟群体品系"
+  },
+  {
+    "sample_id": "RN-L010",
+    "name": "私域品系 RN-L010",
+    "subpopulation": "Indica",
+    "is_parent": false,
+    "role_note": "Indica 虚拟群体品系"
+  },
+  {
+    "sample_id": "RN-L011",
+    "name": "私域品系 RN-L011",
+    "subpopulation": "Indica",
+    "is_parent": false,
+    "role_note": "Indica 虚拟群体品系"
+  },
+  {
+    "sample_id": "RN-L012",
+    "name": "私域品系 RN-L012",
+    "subpopulation": "Indica",
+    "is_parent": false,
+    "role_note": "Indica 虚拟群体品系"
+  },
+  {
+    "sample_id": "RN-L013",
+    "name": "私域品系 RN-L013",
+    "subpopulation": "Indica",
+    "is_parent": false,
+    "role_note": "Indica 虚拟群体品系"
+  },
+  {
+    "sample_id": "RN-L014",
+    "name": "私域品系 RN-L014",
+    "subpopulation": "Indica",
+    "is_parent": false,
+    "role_note": "Indica 虚拟群体品系"
+  },
+  {
+    "sample_id": "RN-L015",
+    "name": "私域品系 RN-L015",
+    "subpopulation": "Indica",
+    "is_parent": false,
+    "role_note": "Indica 虚拟群体品系"
+  },
+  {
+    "sample_id": "RN-L016",
+    "name": "私域品系 RN-L016",
+    "subpopulation": "Indica",
+    "is_parent": false,
+    "role_note": "Indica 虚拟群体品系"
+  },
+  {
+    "sample_id": "RN-L017",
+    "name": "私域品系 RN-L017",
+    "subpopulation": "Indica",
+    "is_parent": false,
+    "role_note": "Indica 虚拟群体品系"
+  },
+  {
+    "sample_id": "RN-L018",
+    "name": "私域品系 RN-L018",
+    "subpopulation": "Indica",
+    "is_parent": false,
+    "role_note": "Indica 虚拟群体品系"
+  },
+  {
+    "sample_id": "RN-L019",
+    "name": "私域品系 RN-L019",
+    "subpopulation": "Indica",
+    "is_parent": false,
+    "role_note": "Indica 虚拟群体品系"
+  },
+  {
+    "sample_id": "RN-L020",
+    "name": "私域品系 RN-L020",
+    "subpopulation": "Indica",
+    "is_parent": false,
+    "role_note": "Indica 虚拟群体品系"
+  },
+  {
+    "sample_id": "RN-L021",
+    "name": "私域品系 RN-L021",
+    "subpopulation": "Indica",
+    "is_parent": false,
+    "role_note": "Indica 虚拟群体品系"
+  },
+  {
+    "sample_id": "RN-L022",
+    "name": "私域品系 RN-L022",
+    "subpopulation": "Indica",
+    "is_parent": false,
+    "role_note": "Indica 虚拟群体品系"
+  },
+  {
+    "sample_id": "RN-L023",
+    "name": "私域品系 RN-L023",
+    "subpopulation": "Indica",
+    "is_parent": false,
+    "role_note": "Indica 虚拟群体品系"
+  },
+  {
+    "sample_id": "RN-L024",
+    "name": "私域品系 RN-L024",
+    "subpopulation": "Indica",
+    "is_parent": false,
+    "role_note": "Indica 虚拟群体品系"
+  },
+  {
+    "sample_id": "RN-L025",
+    "name": "私域品系 RN-L025",
+    "subpopulation": "Indica",
+    "is_parent": false,
+    "role_note": "Indica 虚拟群体品系"
+  },
+  {
+    "sample_id": "RN-L026",
+    "name": "私域品系 RN-L026",
+    "subpopulation": "Indica",
+    "is_parent": false,
+    "role_note": "Indica 虚拟群体品系"
+  },
+  {
+    "sample_id": "RN-L027",
+    "name": "私域品系 RN-L027",
+    "subpopulation": "Indica",
+    "is_parent": false,
+    "role_note": "Indica 虚拟群体品系"
+  },
+  {
+    "sample_id": "RN-L028",
+    "name": "私域品系 RN-L028",
+    "subpopulation": "Indica",
+    "is_parent": false,
+    "role_note": "Indica 虚拟群体品系"
+  },
+  {
+    "sample_id": "RN-L029",
+    "name": "私域品系 RN-L029",
+    "subpopulation": "Indica",
+    "is_parent": false,
+    "role_note": "Indica 虚拟群体品系"
+  },
+  {
+    "sample_id": "RN-L030",
+    "name": "私域品系 RN-L030",
+    "subpopulation": "Indica",
+    "is_parent": false,
+    "role_note": "Indica 虚拟群体品系"
+  },
+  {
+    "sample_id": "RN-L031",
+    "name": "私域品系 RN-L031",
+    "subpopulation": "Indica",
+    "is_parent": false,
+    "role_note": "Indica 虚拟群体品系"
+  },
+  {
+    "sample_id": "RN-L032",
+    "name": "私域品系 RN-L032",
+    "subpopulation": "Indica",
+    "is_parent": false,
+    "role_note": "Indica 虚拟群体品系"
+  },
+  {
+    "sample_id": "RN-L033",
+    "name": "私域品系 RN-L033",
+    "subpopulation": "Indica",
+    "is_parent": false,
+    "role_note": "Indica 虚拟群体品系"
+  },
+  {
+    "sample_id": "RN-L034",
+    "name": "私域品系 RN-L034",
+    "subpopulation": "Indica",
+    "is_parent": false,
+    "role_note": "Indica 虚拟群体品系"
+  },
+  {
+    "sample_id": "RN-L035",
+    "name": "私域品系 RN-L035",
+    "subpopulation": "Indica",
+    "is_parent": false,
+    "role_note": "Indica 虚拟群体品系"
+  },
+  {
+    "sample_id": "RN-L036",
+    "name": "私域品系 RN-L036",
+    "subpopulation": "Indica",
+    "is_parent": false,
+    "role_note": "Indica 虚拟群体品系"
+  },
+  {
+    "sample_id": "RN-L037",
+    "name": "私域品系 RN-L037",
+    "subpopulation": "Indica",
+    "is_parent": false,
+    "role_note": "Indica 虚拟群体品系"
+  },
+  {
+    "sample_id": "RN-L038",
+    "name": "私域品系 RN-L038",
+    "subpopulation": "Indica",
+    "is_parent": false,
+    "role_note": "Indica 虚拟群体品系"
+  },
+  {
+    "sample_id": "RN-L039",
+    "name": "私域品系 RN-L039",
+    "subpopulation": "Indica",
+    "is_parent": false,
+    "role_note": "Indica 虚拟群体品系"
+  },
+  {
+    "sample_id": "RN-L040",
+    "name": "私域品系 RN-L040",
+    "subpopulation": "Indica",
+    "is_parent": false,
+    "role_note": "Indica 虚拟群体品系"
+  },
+  {
+    "sample_id": "RN-L041",
+    "name": "私域品系 RN-L041",
+    "subpopulation": "Indica",
+    "is_parent": false,
+    "role_note": "Indica 虚拟群体品系"
+  },
+  {
+    "sample_id": "RN-L042",
+    "name": "私域品系 RN-L042",
+    "subpopulation": "Indica",
+    "is_parent": false,
+    "role_note": "Indica 虚拟群体品系"
+  },
+  {
+    "sample_id": "RN-L043",
+    "name": "私域品系 RN-L043",
+    "subpopulation": "Indica",
+    "is_parent": false,
+    "role_note": "Indica 虚拟群体品系"
+  },
+  {
+    "sample_id": "RN-L044",
+    "name": "私域品系 RN-L044",
+    "subpopulation": "Indica",
+    "is_parent": false,
+    "role_note": "Indica 虚拟群体品系"
+  },
+  {
+    "sample_id": "RN-L045",
+    "name": "私域品系 RN-L045",
+    "subpopulation": "Indica",
+    "is_parent": false,
+    "role_note": "Indica 虚拟群体品系"
+  },
+  {
+    "sample_id": "RN-L046",
+    "name": "私域品系 RN-L046",
+    "subpopulation": "Indica",
+    "is_parent": false,
+    "role_note": "Indica 虚拟群体品系"
+  },
+  {
+    "sample_id": "RN-L047",
+    "name": "私域品系 RN-L047",
+    "subpopulation": "Indica",
+    "is_parent": false,
+    "role_note": "Indica 虚拟群体品系"
+  },
+  {
+    "sample_id": "RN-L048",
+    "name": "私域品系 RN-L048",
+    "subpopulation": "Indica",
+    "is_parent": false,
+    "role_note": "Indica 虚拟群体品系"
+  },
+  {
+    "sample_id": "RN-L049",
+    "name": "私域品系 RN-L049",
+    "subpopulation": "Indica",
+    "is_parent": false,
+    "role_note": "Indica 虚拟群体品系"
+  },
+  {
+    "sample_id": "RN-L050",
+    "name": "私域品系 RN-L050",
+    "subpopulation": "Indica",
+    "is_parent": false,
+    "role_note": "Indica 虚拟群体品系"
+  },
+  {
+    "sample_id": "RN-L051",
+    "name": "私域品系 RN-L051",
+    "subpopulation": "Indica",
+    "is_parent": false,
+    "role_note": "Indica 虚拟群体品系"
+  },
+  {
+    "sample_id": "RN-L052",
+    "name": "私域品系 RN-L052",
+    "subpopulation": "Indica",
+    "is_parent": false,
+    "role_note": "Indica 虚拟群体品系"
+  },
+  {
+    "sample_id": "RN-L053",
+    "name": "私域品系 RN-L053",
+    "subpopulation": "Indica",
+    "is_parent": false,
+    "role_note": "Indica 虚拟群体品系"
+  },
+  {
+    "sample_id": "RN-L054",
+    "name": "私域品系 RN-L054",
+    "subpopulation": "Indica",
+    "is_parent": false,
+    "role_note": "Indica 虚拟群体品系"
+  },
+  {
+    "sample_id": "RN-L055",
+    "name": "私域品系 RN-L055",
+    "subpopulation": "Indica",
+    "is_parent": false,
+    "role_note": "Indica 虚拟群体品系"
+  },
+  {
+    "sample_id": "RN-L056",
+    "name": "私域品系 RN-L056",
+    "subpopulation": "Indica",
+    "is_parent": false,
+    "role_note": "Indica 虚拟群体品系"
+  },
+  {
+    "sample_id": "RN-L057",
+    "name": "私域品系 RN-L057",
+    "subpopulation": "Indica",
+    "is_parent": false,
+    "role_note": "Indica 虚拟群体品系"
+  },
+  {
+    "sample_id": "RN-L058",
+    "name": "私域品系 RN-L058",
+    "subpopulation": "Indica",
+    "is_parent": false,
+    "role_note": "Indica 虚拟群体品系"
+  },
+  {
+    "sample_id": "RN-L059",
+    "name": "私域品系 RN-L059",
+    "subpopulation": "Japonica",
+    "is_parent": false,
+    "role_note": "Japonica 虚拟群体品系"
+  },
+  {
+    "sample_id": "RN-L060",
+    "name": "私域品系 RN-L060",
+    "subpopulation": "Japonica",
+    "is_parent": false,
+    "role_note": "Japonica 虚拟群体品系"
+  },
+  {
+    "sample_id": "RN-L061",
+    "name": "私域品系 RN-L061",
+    "subpopulation": "Japonica",
+    "is_parent": false,
+    "role_note": "Japonica 虚拟群体品系"
+  },
+  {
+    "sample_id": "RN-L062",
+    "name": "私域品系 RN-L062",
+    "subpopulation": "Japonica",
+    "is_parent": false,
+    "role_note": "Japonica 虚拟群体品系"
+  },
+  {
+    "sample_id": "RN-L063",
+    "name": "私域品系 RN-L063",
+    "subpopulation": "Japonica",
+    "is_parent": false,
+    "role_note": "Japonica 虚拟群体品系"
+  },
+  {
+    "sample_id": "RN-L064",
+    "name": "私域品系 RN-L064",
+    "subpopulation": "Japonica",
+    "is_parent": false,
+    "role_note": "Japonica 虚拟群体品系"
+  },
+  {
+    "sample_id": "RN-L065",
+    "name": "私域品系 RN-L065",
+    "subpopulation": "Japonica",
+    "is_parent": false,
+    "role_note": "Japonica 虚拟群体品系"
+  },
+  {
+    "sample_id": "RN-L066",
+    "name": "私域品系 RN-L066",
+    "subpopulation": "Japonica",
+    "is_parent": false,
+    "role_note": "Japonica 虚拟群体品系"
+  },
+  {
+    "sample_id": "RN-L067",
+    "name": "私域品系 RN-L067",
+    "subpopulation": "Japonica",
+    "is_parent": false,
+    "role_note": "Japonica 虚拟群体品系"
+  },
+  {
+    "sample_id": "RN-L068",
+    "name": "私域品系 RN-L068",
+    "subpopulation": "Japonica",
+    "is_parent": false,
+    "role_note": "Japonica 虚拟群体品系"
+  },
+  {
+    "sample_id": "RN-L069",
+    "name": "私域品系 RN-L069",
+    "subpopulation": "Japonica",
+    "is_parent": false,
+    "role_note": "Japonica 虚拟群体品系"
+  },
+  {
+    "sample_id": "RN-L070",
+    "name": "私域品系 RN-L070",
+    "subpopulation": "Japonica",
+    "is_parent": false,
+    "role_note": "Japonica 虚拟群体品系"
+  },
+  {
+    "sample_id": "RN-L071",
+    "name": "私域品系 RN-L071",
+    "subpopulation": "Japonica",
+    "is_parent": false,
+    "role_note": "Japonica 虚拟群体品系"
+  },
+  {
+    "sample_id": "RN-L072",
+    "name": "私域品系 RN-L072",
+    "subpopulation": "Japonica",
+    "is_parent": false,
+    "role_note": "Japonica 虚拟群体品系"
+  },
+  {
+    "sample_id": "RN-L073",
+    "name": "私域品系 RN-L073",
+    "subpopulation": "Japonica",
+    "is_parent": false,
+    "role_note": "Japonica 虚拟群体品系"
+  },
+  {
+    "sample_id": "RN-L074",
+    "name": "私域品系 RN-L074",
+    "subpopulation": "Japonica",
+    "is_parent": false,
+    "role_note": "Japonica 虚拟群体品系"
+  },
+  {
+    "sample_id": "RN-L075",
+    "name": "私域品系 RN-L075",
+    "subpopulation": "Japonica",
+    "is_parent": false,
+    "role_note": "Japonica 虚拟群体品系"
+  },
+  {
+    "sample_id": "RN-L076",
+    "name": "私域品系 RN-L076",
+    "subpopulation": "Japonica",
+    "is_parent": false,
+    "role_note": "Japonica 虚拟群体品系"
+  },
+  {
+    "sample_id": "RN-L077",
+    "name": "私域品系 RN-L077",
+    "subpopulation": "Japonica",
+    "is_parent": false,
+    "role_note": "Japonica 虚拟群体品系"
+  },
+  {
+    "sample_id": "RN-L078",
+    "name": "私域品系 RN-L078",
+    "subpopulation": "Japonica",
+    "is_parent": false,
+    "role_note": "Japonica 虚拟群体品系"
+  },
+  {
+    "sample_id": "RN-L079",
+    "name": "私域品系 RN-L079",
+    "subpopulation": "Japonica",
+    "is_parent": false,
+    "role_note": "Japonica 虚拟群体品系"
+  },
+  {
+    "sample_id": "RN-L080",
+    "name": "私域品系 RN-L080",
+    "subpopulation": "Japonica",
+    "is_parent": false,
+    "role_note": "Japonica 虚拟群体品系"
+  },
+  {
+    "sample_id": "RN-L081",
+    "name": "私域品系 RN-L081",
+    "subpopulation": "Japonica",
+    "is_parent": false,
+    "role_note": "Japonica 虚拟群体品系"
+  },
+  {
+    "sample_id": "RN-L082",
+    "name": "私域品系 RN-L082",
+    "subpopulation": "Japonica",
+    "is_parent": false,
+    "role_note": "Japonica 虚拟群体品系"
+  },
+  {
+    "sample_id": "RN-L083",
+    "name": "私域品系 RN-L083",
+    "subpopulation": "Japonica",
+    "is_parent": false,
+    "role_note": "Japonica 虚拟群体品系"
+  },
+  {
+    "sample_id": "RN-L084",
+    "name": "私域品系 RN-L084",
+    "subpopulation": "Japonica",
+    "is_parent": false,
+    "role_note": "Japonica 虚拟群体品系"
+  },
+  {
+    "sample_id": "RN-L085",
+    "name": "私域品系 RN-L085",
+    "subpopulation": "Japonica",
+    "is_parent": false,
+    "role_note": "Japonica 虚拟群体品系"
+  },
+  {
+    "sample_id": "RN-L086",
+    "name": "私域品系 RN-L086",
+    "subpopulation": "Japonica",
+    "is_parent": false,
+    "role_note": "Japonica 虚拟群体品系"
+  },
+  {
+    "sample_id": "RN-L087",
+    "name": "私域品系 RN-L087",
+    "subpopulation": "Japonica",
+    "is_parent": false,
+    "role_note": "Japonica 虚拟群体品系"
+  },
+  {
+    "sample_id": "RN-L088",
+    "name": "私域品系 RN-L088",
+    "subpopulation": "Japonica",
+    "is_parent": false,
+    "role_note": "Japonica 虚拟群体品系"
+  },
+  {
+    "sample_id": "RN-L089",
+    "name": "私域品系 RN-L089",
+    "subpopulation": "Japonica",
+    "is_parent": false,
+    "role_note": "Japonica 虚拟群体品系"
+  },
+  {
+    "sample_id": "RN-L090",
+    "name": "私域品系 RN-L090",
+    "subpopulation": "Japonica",
+    "is_parent": false,
+    "role_note": "Japonica 虚拟群体品系"
+  },
+  {
+    "sample_id": "RN-L091",
+    "name": "私域品系 RN-L091",
+    "subpopulation": "Japonica",
+    "is_parent": false,
+    "role_note": "Japonica 虚拟群体品系"
+  },
+  {
+    "sample_id": "RN-L092",
+    "name": "私域品系 RN-L092",
+    "subpopulation": "Japonica",
+    "is_parent": false,
+    "role_note": "Japonica 虚拟群体品系"
+  },
+  {
+    "sample_id": "RN-L093",
+    "name": "私域品系 RN-L093",
+    "subpopulation": "Japonica",
+    "is_parent": false,
+    "role_note": "Japonica 虚拟群体品系"
+  },
+  {
+    "sample_id": "RN-L094",
+    "name": "私域品系 RN-L094",
+    "subpopulation": "Japonica",
+    "is_parent": false,
+    "role_note": "Japonica 虚拟群体品系"
+  },
+  {
+    "sample_id": "RN-L095",
+    "name": "私域品系 RN-L095",
+    "subpopulation": "Japonica",
+    "is_parent": false,
+    "role_note": "Japonica 虚拟群体品系"
+  },
+  {
+    "sample_id": "RN-L096",
+    "name": "私域品系 RN-L096",
+    "subpopulation": "Japonica",
+    "is_parent": false,
+    "role_note": "Japonica 虚拟群体品系"
+  },
+  {
+    "sample_id": "RN-L097",
+    "name": "私域品系 RN-L097",
+    "subpopulation": "Aus",
+    "is_parent": false,
+    "role_note": "Aus 虚拟群体品系"
+  },
+  {
+    "sample_id": "RN-L098",
+    "name": "私域品系 RN-L098",
+    "subpopulation": "Aus",
+    "is_parent": false,
+    "role_note": "Aus 虚拟群体品系"
+  },
+  {
+    "sample_id": "RN-L099",
+    "name": "私域品系 RN-L099",
+    "subpopulation": "Aus",
+    "is_parent": false,
+    "role_note": "Aus 虚拟群体品系"
+  },
+  {
+    "sample_id": "RN-L100",
+    "name": "私域品系 RN-L100",
+    "subpopulation": "Aus",
+    "is_parent": false,
+    "role_note": "Aus 虚拟群体品系"
+  },
+  {
+    "sample_id": "RN-L101",
+    "name": "私域品系 RN-L101",
+    "subpopulation": "Aus",
+    "is_parent": false,
+    "role_note": "Aus 虚拟群体品系"
+  },
+  {
+    "sample_id": "RN-L102",
+    "name": "私域品系 RN-L102",
+    "subpopulation": "Aus",
+    "is_parent": false,
+    "role_note": "Aus 虚拟群体品系"
+  },
+  {
+    "sample_id": "RN-L103",
+    "name": "私域品系 RN-L103",
+    "subpopulation": "Aus",
+    "is_parent": false,
+    "role_note": "Aus 虚拟群体品系"
+  },
+  {
+    "sample_id": "RN-L104",
+    "name": "私域品系 RN-L104",
+    "subpopulation": "Aus",
+    "is_parent": false,
+    "role_note": "Aus 虚拟群体品系"
+  },
+  {
+    "sample_id": "RN-L105",
+    "name": "私域品系 RN-L105",
+    "subpopulation": "Aus",
+    "is_parent": false,
+    "role_note": "Aus 虚拟群体品系"
+  },
+  {
+    "sample_id": "RN-L106",
+    "name": "私域品系 RN-L106",
+    "subpopulation": "Aus",
+    "is_parent": false,
+    "role_note": "Aus 虚拟群体品系"
+  },
+  {
+    "sample_id": "RN-L107",
+    "name": "私域品系 RN-L107",
+    "subpopulation": "Aus",
+    "is_parent": false,
+    "role_note": "Aus 虚拟群体品系"
+  },
+  {
+    "sample_id": "RN-L108",
+    "name": "私域品系 RN-L108",
+    "subpopulation": "Aus",
+    "is_parent": false,
+    "role_note": "Aus 虚拟群体品系"
+  },
+  {
+    "sample_id": "RN-L109",
+    "name": "私域品系 RN-L109",
+    "subpopulation": "Aus",
+    "is_parent": false,
+    "role_note": "Aus 虚拟群体品系"
+  },
+  {
+    "sample_id": "RN-L110",
+    "name": "私域品系 RN-L110",
+    "subpopulation": "Aus",
+    "is_parent": false,
+    "role_note": "Aus 虚拟群体品系"
+  },
+  {
+    "sample_id": "RN-L111",
+    "name": "私域品系 RN-L111",
+    "subpopulation": "Aus",
+    "is_parent": false,
+    "role_note": "Aus 虚拟群体品系"
+  },
+  {
+    "sample_id": "RN-L112",
+    "name": "私域品系 RN-L112",
+    "subpopulation": "Aus",
+    "is_parent": false,
+    "role_note": "Aus 虚拟群体品系"
+  }
+]

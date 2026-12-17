@@ -1,0 +1,949 @@
+[
+  {
+    "gene_id": "GS3",
+    "symbol": "GS3",
+    "msu_id": "Os03g0407400",
+    "id_note": "RAP-DB fallback ID (MSU7 lacks official model; coordinates anchored to IRGSP-1.0/MSU7)",
+    "chrom": "Chr3",
+    "gene_start": 16729501,
+    "gene_end": 16735109,
+    "strand": "-",
+    "primary_trait": "GL",
+    "linked_traits": [
+      "GL",
+      "TGW"
+    ],
+    "mechanism_summary": "编码跨膜G蛋白γ亚基，负调控籽粒长度；第2外显子C→A无义突变导致蛋白截短，解除对粒长的抑制，显著增加粒长与千粒重。",
+    "alleles": [
+      {
+        "allele_id": "GS3-C",
+        "label": "GS3-C (野生短粒型 / REF)",
+        "short_label": "GS3-C (WT)",
+        "is_reference": true,
+        "color": "#64748b",
+        "trait_effects": [
+          {
+            "trait_id": "GL",
+            "trait_direction": "decrease",
+            "breeding_value": "context_dependent",
+            "effect_note": "维持短圆粒表型（粳稻短粒选育可选，长粒优质稻一般为非有利型）"
+          },
+          {
+            "trait_id": "TGW",
+            "trait_direction": "decrease",
+            "breeding_value": "unfavourable",
+            "effect_note": "千粒重相对较低"
+          }
+        ],
+        "functional_note": "完整GS3蛋白保持对籽粒纵向细胞分裂的抑制。"
+      },
+      {
+        "allele_id": "GS3-A",
+        "label": "GS3-A (长粒无义突变型 / ALT)",
+        "short_label": "GS3-A (Long)",
+        "is_reference": false,
+        "color": "#0f766e",
+        "trait_effects": [
+          {
+            "trait_id": "GL",
+            "trait_direction": "increase",
+            "breeding_value": "favourable",
+            "effect_note": "显著增加粒长（约 +1.2 ~ +1.6 mm）"
+          },
+          {
+            "trait_id": "TGW",
+            "trait_direction": "increase",
+            "breeding_value": "favourable",
+            "effect_note": "伴随粒长增加提升千粒重（约 +2.5 ~ +3.5 g）"
+          }
+        ],
+        "functional_note": "Exon 2 C→A 提前终止密码子（p.Cys55*），功能缺失解除粒长抑制。"
+      },
+      {
+        "allele_id": "GS3-Het",
+        "label": "GS3-Het (杂合型)",
+        "short_label": "GS3-Het",
+        "is_reference": false,
+        "color": "#d97706",
+        "trait_effects": [
+          {
+            "trait_id": "GL",
+            "trait_direction": "increase",
+            "breeding_value": "context_dependent",
+            "effect_note": "表现为中粒/偏短粒（不完全隐性），后代继续分离"
+          }
+        ],
+        "functional_note": "杂合状态，育种利用需自交纯合固定。"
+      }
+    ],
+    "tiers": {
+      "causal_variant": {
+        "site_id": "GS3_CV_16733441",
+        "chrom": "Chr3",
+        "pos": 16733441,
+        "ref": "C",
+        "alt": "A",
+        "sv_len": 0,
+        "variant_class": "SNP",
+        "region": "CDS (Exon 2)",
+        "consequence": "stop_gained (p.Cys55*)",
+        "min_dp": 8,
+        "min_gq": 20,
+        "gt_to_allele": {
+          "0/0": "GS3-C",
+          "1/1": "GS3-A",
+          "0/1": "GS3-Het"
+        }
+      },
+      "locus_site": {
+        "site_id": "GS3_TAG_16732910",
+        "chrom": "Chr3",
+        "pos": 16732910,
+        "ref": "G",
+        "alt": "T",
+        "sv_len": 0,
+        "variant_class": "SNP",
+        "region": "Intron 2 (Tag SNP)",
+        "ld_r2": 0.94,
+        "min_dp": 8,
+        "min_gq": 20,
+        "gt_to_allele": {
+          "0/0": "GS3-C",
+          "1/1": "GS3-A",
+          "0/1": "GS3-Het"
+        }
+      },
+      "haplotype": {
+        "block_id": "GS3_HAP_CDS_PRO2K",
+        "region": "CDS + Upstream 2 kb Promoter",
+        "min_dp": 8,
+        "min_gq": 20,
+        "het_allele_id": "GS3-Het",
+        "sites": [
+          {
+            "site_id": "GS3_H1_16735900",
+            "chrom": "Chr3",
+            "pos": 16735900,
+            "ref": "A",
+            "alt": "G",
+            "region": "Promoter -800 bp"
+          },
+          {
+            "site_id": "GS3_H2_16734210",
+            "chrom": "Chr3",
+            "pos": 16734210,
+            "ref": "T",
+            "alt": "C",
+            "region": "Exon 1"
+          },
+          {
+            "site_id": "GS3_H3_16731120",
+            "chrom": "Chr3",
+            "pos": 16731120,
+            "ref": "G",
+            "alt": "A",
+            "region": "Exon 5"
+          }
+        ],
+        "haplotypes": [
+          {
+            "hap_id": "Hap1",
+            "signature": "ATG",
+            "allele_id": "GS3-C",
+            "note": "常见短粒单倍型"
+          },
+          {
+            "hap_id": "Hap2",
+            "signature": "GCA",
+            "allele_id": "GS3-A",
+            "note": "长粒优势单倍型"
+          }
+        ]
+      }
+    }
+  },
+  {
+    "gene_id": "GW5",
+    "symbol": "GW5 (qSW5)",
+    "msu_id": "LOC_Os05g09520",
+    "id_note": "MSU7 official locus",
+    "chrom": "Chr5",
+    "gene_start": 5360622,
+    "gene_end": 5362490,
+    "strand": "+",
+    "primary_trait": "GW",
+    "linked_traits": [
+      "GW",
+      "TGW"
+    ],
+    "mechanism_summary": "编码钙调蛋白结合蛋白，通过抑制GSK2激酶调控油菜素内酯信号；上游1212-bp大片段缺失（PAV）降低表达量，导致粒宽增加、千粒重提高。",
+    "alleles": [
+      {
+        "allele_id": "GW5-Ref",
+        "label": "GW5-Ref (完整序列窄粒型 / REF)",
+        "short_label": "GW5-Ref (Slender)",
+        "is_reference": true,
+        "color": "#64748b",
+        "trait_effects": [
+          {
+            "trait_id": "GW",
+            "trait_direction": "decrease",
+            "breeding_value": "context_dependent",
+            "effect_note": "籽粒较细长（长粒低垩白优质籼稻常偏好此型）"
+          },
+          {
+            "trait_id": "TGW",
+            "trait_direction": "decrease",
+            "breeding_value": "context_dependent",
+            "effect_note": "千粒重略低，但有利于外观品质"
+          }
+        ],
+        "functional_note": "完整调控区维持GW5正常表达，限制颖壳横向扩展。"
+      },
+      {
+        "allele_id": "GW5-Del1212",
+        "label": "GW5-Del1212 (1212-bp缺失宽粒型 / PAV)",
+        "short_label": "GW5-Del (Wide)",
+        "is_reference": false,
+        "color": "#2563eb",
+        "trait_effects": [
+          {
+            "trait_id": "GW",
+            "trait_direction": "increase",
+            "breeding_value": "favourable",
+            "effect_note": "显著增加粒宽（约 +0.40 ~ +0.55 mm）"
+          },
+          {
+            "trait_id": "TGW",
+            "trait_direction": "increase",
+            "breeding_value": "favourable",
+            "effect_note": "提高千粒重（约 +2.0 ~ +3.0 g），需关注垩白代价"
+          }
+        ],
+        "functional_note": "上游1212-bp结构缺失（PAV ≥50 bp）削弱GW5表达，促进籽粒横向膨大。"
+      },
+      {
+        "allele_id": "GW5-Het",
+        "label": "GW5-Het (PAV杂合携带)",
+        "short_label": "GW5-Het",
+        "is_reference": false,
+        "color": "#d97706",
+        "trait_effects": [
+          {
+            "trait_id": "GW",
+            "trait_direction": "increase",
+            "breeding_value": "context_dependent",
+            "effect_note": "中等粒宽，PAV杂合状态需结合深度复核"
+          }
+        ],
+        "functional_note": "结构变异杂合携带，表型居中。"
+      }
+    ],
+    "tiers": {
+      "causal_variant": {
+        "site_id": "GW5_PAV_5360120",
+        "chrom": "Chr5",
+        "pos": 5360120,
+        "ref": "REF_1212BP",
+        "alt": "DEL_1212BP",
+        "sv_len": 1212,
+        "variant_class": "PAV (>=50 bp)",
+        "region": "Upstream Promoter (-500 bp)",
+        "consequence": "structural_deletion (1212-bp PAV)",
+        "min_dp": 8,
+        "min_gq": 20,
+        "gt_to_allele": {
+          "0/0": "GW5-Ref",
+          "1/1": "GW5-Del1212",
+          "0/1": "GW5-Het"
+        }
+      },
+      "locus_site": {
+        "site_id": "GW5_TAG_5361880",
+        "chrom": "Chr5",
+        "pos": 5361880,
+        "ref": "C",
+        "alt": "T",
+        "sv_len": 0,
+        "variant_class": "SNP",
+        "region": "CDS (Tag SNP)",
+        "ld_r2": 0.91,
+        "min_dp": 8,
+        "min_gq": 20,
+        "gt_to_allele": {
+          "0/0": "GW5-Ref",
+          "1/1": "GW5-Del1212",
+          "0/1": "GW5-Het"
+        }
+      },
+      "haplotype": {
+        "block_id": "GW5_HAP_CDS_PRO2K",
+        "region": "CDS + Upstream 2 kb Promoter",
+        "min_dp": 8,
+        "min_gq": 20,
+        "het_allele_id": "GW5-Het",
+        "sites": [
+          {
+            "site_id": "GW5_H1_5359400",
+            "chrom": "Chr5",
+            "pos": 5359400,
+            "ref": "G",
+            "alt": "A",
+            "region": "Promoter -1.2 kb"
+          },
+          {
+            "site_id": "GW5_H2_5361100",
+            "chrom": "Chr5",
+            "pos": 5361100,
+            "ref": "T",
+            "alt": "C",
+            "region": "CDS"
+          },
+          {
+            "site_id": "GW5_H3_5362210",
+            "chrom": "Chr5",
+            "pos": 5362210,
+            "ref": "A",
+            "alt": "G",
+            "region": "3' UTR"
+          }
+        ],
+        "haplotypes": [
+          {
+            "hap_id": "Hap1",
+            "signature": "GTA",
+            "allele_id": "GW5-Ref",
+            "note": "窄粒单倍型"
+          },
+          {
+            "hap_id": "Hap2",
+            "signature": "ACG",
+            "allele_id": "GW5-Del1212",
+            "note": "宽粒缺失连锁单倍型"
+          }
+        ]
+      }
+    }
+  },
+  {
+    "gene_id": "Gn1a",
+    "symbol": "Gn1a (OsCKX2)",
+    "msu_id": "LOC_Os01g10110",
+    "id_note": "MSU7 official locus",
+    "chrom": "Chr1",
+    "gene_start": 5270449,
+    "gene_end": 5275452,
+    "strand": "+",
+    "primary_trait": "GNP",
+    "linked_traits": [
+      "GNP"
+    ],
+    "mechanism_summary": "编码细胞分裂素氧化酶/脱氢酶（OsCKX2），降解幼穗分生组织中的细胞分裂素；第1外显子11-bp缺失降低酶活，促进细胞分裂素积累并增加每穗粒数。",
+    "alleles": [
+      {
+        "allele_id": "Gn1a-Ref",
+        "label": "Gn1a-Ref (常粒野生型 / REF)",
+        "short_label": "Gn1a-Ref",
+        "is_reference": true,
+        "color": "#64748b",
+        "trait_effects": [
+          {
+            "trait_id": "GNP",
+            "trait_direction": "decrease",
+            "breeding_value": "unfavourable",
+            "effect_note": "每穗粒数处于常规水平"
+          }
+        ],
+        "functional_note": "正常表达OsCKX2，维持常规颖花分化数。"
+      },
+      {
+        "allele_id": "Gn1a-Del11",
+        "label": "Gn1a-Del11 (11-bp缺失大穗型 / InDel)",
+        "short_label": "Gn1a-Del11 (High GNP)",
+        "is_reference": false,
+        "color": "#059669",
+        "trait_effects": [
+          {
+            "trait_id": "GNP",
+            "trait_direction": "increase",
+            "breeding_value": "favourable",
+            "effect_note": "显著增加每穗粒数（约 +25 ~ +38 粒/穗）"
+          }
+        ],
+        "functional_note": "Exon 1 11-bp 短InDel造成移码/表达下调，幼穗细胞分裂素升高。"
+      },
+      {
+        "allele_id": "Gn1a-Het",
+        "label": "Gn1a-Het (杂合型)",
+        "short_label": "Gn1a-Het",
+        "is_reference": false,
+        "color": "#d97706",
+        "trait_effects": [
+          {
+            "trait_id": "GNP",
+            "trait_direction": "increase",
+            "breeding_value": "context_dependent",
+            "effect_note": "每穗粒数中度提升，杂合分离"
+          }
+        ],
+        "functional_note": "杂合基因型，需纯合固定。"
+      }
+    ],
+    "tiers": {
+      "causal_variant": {
+        "site_id": "Gn1a_INDEL_5270823",
+        "chrom": "Chr1",
+        "pos": 5270823,
+        "ref": "CGCCGCCGCCGC",
+        "alt": "C",
+        "sv_len": 11,
+        "variant_class": "Short InDel (1-49 bp)",
+        "region": "CDS (Exon 1)",
+        "consequence": "frameshift_deletion (11-bp InDel)",
+        "min_dp": 8,
+        "min_gq": 20,
+        "gt_to_allele": {
+          "0/0": "Gn1a-Ref",
+          "1/1": "Gn1a-Del11",
+          "0/1": "Gn1a-Het"
+        }
+      },
+      "locus_site": {
+        "site_id": "Gn1a_TAG_5272190",
+        "chrom": "Chr1",
+        "pos": 5272190,
+        "ref": "A",
+        "alt": "G",
+        "sv_len": 0,
+        "variant_class": "SNP",
+        "region": "Intron 2 (Tag SNP)",
+        "ld_r2": 0.89,
+        "min_dp": 8,
+        "min_gq": 20,
+        "gt_to_allele": {
+          "0/0": "Gn1a-Ref",
+          "1/1": "Gn1a-Del11",
+          "0/1": "Gn1a-Het"
+        }
+      },
+      "haplotype": {
+        "block_id": "Gn1a_HAP_CDS_PRO2K",
+        "region": "CDS + Upstream 2 kb Promoter",
+        "min_dp": 8,
+        "min_gq": 20,
+        "het_allele_id": "Gn1a-Het",
+        "sites": [
+          {
+            "site_id": "Gn1a_H1_5269100",
+            "chrom": "Chr1",
+            "pos": 5269100,
+            "ref": "C",
+            "alt": "T",
+            "region": "Promoter -1.3 kb"
+          },
+          {
+            "site_id": "Gn1a_H2_5271500",
+            "chrom": "Chr1",
+            "pos": 5271500,
+            "ref": "G",
+            "alt": "A",
+            "region": "Exon 2"
+          },
+          {
+            "site_id": "Gn1a_H3_5274800",
+            "chrom": "Chr1",
+            "pos": 5274800,
+            "ref": "T",
+            "alt": "C",
+            "region": "Exon 4"
+          }
+        ],
+        "haplotypes": [
+          {
+            "hap_id": "Hap1",
+            "signature": "CGT",
+            "allele_id": "Gn1a-Ref",
+            "note": "常规穗粒数单倍型"
+          },
+          {
+            "hap_id": "Hap2",
+            "signature": "TAC",
+            "allele_id": "Gn1a-Del11",
+            "note": "高粒数Habataki型单倍型"
+          }
+        ]
+      }
+    }
+  },
+  {
+    "gene_id": "IPA1",
+    "symbol": "IPA1 (OsSPL14)",
+    "msu_id": "LOC_Os08g39890",
+    "id_note": "MSU7 official locus",
+    "chrom": "Chr8",
+    "gene_start": 25274082,
+    "gene_end": 25278690,
+    "strand": "+",
+    "primary_trait": "GNP",
+    "linked_traits": [
+      "GNP",
+      "PH"
+    ],
+    "mechanism_summary": "编码SBP-box转录因子OsSPL14；第3外显子OsmiR156靶位点C→A点突变解除转录后剪切抑制，形成少蘖、粗秆、大穗的理想株型。",
+    "alleles": [
+      {
+        "allele_id": "IPA1-Ref",
+        "label": "IPA1-Ref (野生型 / REF)",
+        "short_label": "IPA1-Ref",
+        "is_reference": true,
+        "color": "#64748b",
+        "trait_effects": [
+          {
+            "trait_id": "GNP",
+            "trait_direction": "decrease",
+            "breeding_value": "neutral",
+            "effect_note": "常规穗型与分蘖平衡"
+          }
+        ],
+        "functional_note": "受OsmiR156正常剪切调控。"
+      },
+      {
+        "allele_id": "IPA1-A",
+        "label": "IPA1-A (理想株型大穗突变 / ALT)",
+        "short_label": "IPA1-A (Ideal)",
+        "is_reference": false,
+        "color": "#7c3aed",
+        "trait_effects": [
+          {
+            "trait_id": "GNP",
+            "trait_direction": "increase",
+            "breeding_value": "favourable",
+            "effect_note": "显著增加每穗粒数（约 +30 ~ +45 粒/穗）与茎秆强度"
+          },
+          {
+            "trait_id": "PH",
+            "trait_direction": "increase",
+            "breeding_value": "context_dependent",
+            "effect_note": "株高轻度增加（约 +5 ~ +8 cm），高肥条件下需配合矮秆基因"
+          }
+        ],
+        "functional_note": "miR156靶位点突变导致OsSPL14过表达，枝梗分化增强。"
+      },
+      {
+        "allele_id": "IPA1-Het",
+        "label": "IPA1-Het (杂合型)",
+        "short_label": "IPA1-Het",
+        "is_reference": false,
+        "color": "#d97706",
+        "trait_effects": [
+          {
+            "trait_id": "GNP",
+            "trait_direction": "increase",
+            "breeding_value": "favourable",
+            "effect_note": "呈半显性增粒效应，杂交稻配组中常具利用价值"
+          }
+        ],
+        "functional_note": "半显性效应，F1杂种中即可表现大穗优势。"
+      }
+    ],
+    "tiers": {
+      "causal_variant": {
+        "site_id": "IPA1_CV_25274449",
+        "chrom": "Chr8",
+        "pos": 25274449,
+        "ref": "C",
+        "alt": "A",
+        "sv_len": 0,
+        "variant_class": "SNP",
+        "region": "CDS (Exon 3 miR156 target)",
+        "consequence": "miRNA_target_disruption (C>A)",
+        "min_dp": 8,
+        "min_gq": 20,
+        "gt_to_allele": {
+          "0/0": "IPA1-Ref",
+          "1/1": "IPA1-A",
+          "0/1": "IPA1-Het"
+        }
+      },
+      "locus_site": {
+        "site_id": "IPA1_TAG_25275310",
+        "chrom": "Chr8",
+        "pos": 25275310,
+        "ref": "T",
+        "alt": "G",
+        "sv_len": 0,
+        "variant_class": "SNP",
+        "region": "Intron 3 (Tag SNP)",
+        "ld_r2": 0.93,
+        "min_dp": 8,
+        "min_gq": 20,
+        "gt_to_allele": {
+          "0/0": "IPA1-Ref",
+          "1/1": "IPA1-A",
+          "0/1": "IPA1-Het"
+        }
+      },
+      "haplotype": {
+        "block_id": "IPA1_HAP_CDS_PRO2K",
+        "region": "CDS + Upstream 2 kb Promoter",
+        "min_dp": 8,
+        "min_gq": 20,
+        "het_allele_id": "IPA1-Het",
+        "sites": [
+          {
+            "site_id": "IPA1_H1_25272500",
+            "chrom": "Chr8",
+            "pos": 25272500,
+            "ref": "A",
+            "alt": "T",
+            "region": "Promoter -1.5 kb"
+          },
+          {
+            "site_id": "IPA1_H2_25276200",
+            "chrom": "Chr8",
+            "pos": 25276200,
+            "ref": "C",
+            "alt": "G",
+            "region": "Exon 4"
+          },
+          {
+            "site_id": "IPA1_H3_25278100",
+            "chrom": "Chr8",
+            "pos": 25278100,
+            "ref": "G",
+            "alt": "A",
+            "region": "3' UTR"
+          }
+        ],
+        "haplotypes": [
+          {
+            "hap_id": "Hap1",
+            "signature": "ACG",
+            "allele_id": "IPA1-Ref",
+            "note": "野生株型单倍型"
+          },
+          {
+            "hap_id": "Hap2",
+            "signature": "TGA",
+            "allele_id": "IPA1-A",
+            "note": "理想株型大穗单倍型"
+          }
+        ]
+      }
+    }
+  },
+  {
+    "gene_id": "Ghd7",
+    "symbol": "Ghd7",
+    "msu_id": "LOC_Os07g15770",
+    "id_note": "MSU7 official locus",
+    "chrom": "Chr7",
+    "gene_start": 9152377,
+    "gene_end": 9155052,
+    "strand": "+",
+    "primary_trait": "HD",
+    "linked_traits": [
+      "HD",
+      "GNP",
+      "PH"
+    ],
+    "mechanism_summary": "编码含CCT结构域的核蛋白，在长日照下抑制抽穗并同步提高每穗粒数与株高；不同单倍型呈现强/中/弱功能梯度，决定生态区适应性与产量潜力。",
+    "alleles": [
+      {
+        "allele_id": "Ghd7-Strong",
+        "label": "Ghd7-Strong (强功能晚抽穗大穗型 / Hap1)",
+        "short_label": "Ghd7-Strong",
+        "is_reference": true,
+        "color": "#0284c7",
+        "trait_effects": [
+          {
+            "trait_id": "HD",
+            "trait_direction": "increase",
+            "breeding_value": "context_dependent",
+            "effect_note": "延迟抽穗（约 +12 ~ +18 天），适合华中/华南长生育期生态区"
+          },
+          {
+            "trait_id": "GNP",
+            "trait_direction": "increase",
+            "breeding_value": "favourable",
+            "effect_note": "显著增加每穗粒数（约 +25 ~ +40 粒/穗）"
+          }
+        ],
+        "functional_note": "完整CCT结构域，强力抑制Ehd1，延长营养生长期并扩大穗容量。"
+      },
+      {
+        "allele_id": "Ghd7-Weak",
+        "label": "Ghd7-Weak (弱功能早抽穗型 / Hap2)",
+        "short_label": "Ghd7-Weak",
+        "is_reference": false,
+        "color": "#e11d48",
+        "trait_effects": [
+          {
+            "trait_id": "HD",
+            "trait_direction": "decrease",
+            "breeding_value": "context_dependent",
+            "effect_note": "显著提早抽穗，适合北方高纬度/双季早稻区"
+          },
+          {
+            "trait_id": "GNP",
+            "trait_direction": "decrease",
+            "breeding_value": "unfavourable",
+            "effect_note": "穗粒数相对降低，需其他增粒位点补偿"
+          }
+        ],
+        "functional_note": "编码区提前终止/弱功能突变，削弱长日照开花抑制。"
+      },
+      {
+        "allele_id": "Ghd7-Het",
+        "label": "Ghd7-Het (杂合型)",
+        "short_label": "Ghd7-Het",
+        "is_reference": false,
+        "color": "#d97706",
+        "trait_effects": [
+          {
+            "trait_id": "HD",
+            "trait_direction": "increase",
+            "breeding_value": "context_dependent",
+            "effect_note": "抽穗期介于双亲之间，偏晚熟"
+          }
+        ],
+        "functional_note": "杂合状态。"
+      }
+    ],
+    "tiers": {
+      "causal_variant": {
+        "site_id": "Ghd7_CV_9153205",
+        "chrom": "Chr7",
+        "pos": 9153205,
+        "ref": "G",
+        "alt": "T",
+        "sv_len": 0,
+        "variant_class": "SNP",
+        "region": "CDS (Exon 1)",
+        "consequence": "stop_gained (p.Glu53*)",
+        "min_dp": 8,
+        "min_gq": 20,
+        "gt_to_allele": {
+          "0/0": "Ghd7-Strong",
+          "1/1": "Ghd7-Weak",
+          "0/1": "Ghd7-Het"
+        }
+      },
+      "locus_site": {
+        "site_id": "Ghd7_TAG_9154120",
+        "chrom": "Chr7",
+        "pos": 9154120,
+        "ref": "C",
+        "alt": "A",
+        "sv_len": 0,
+        "variant_class": "SNP",
+        "region": "Intron 1 (Tag SNP)",
+        "ld_r2": 0.9,
+        "min_dp": 8,
+        "min_gq": 20,
+        "gt_to_allele": {
+          "0/0": "Ghd7-Strong",
+          "1/1": "Ghd7-Weak",
+          "0/1": "Ghd7-Het"
+        }
+      },
+      "haplotype": {
+        "block_id": "Ghd7_HAP_CDS_PRO2K",
+        "region": "CDS + Upstream 2 kb Promoter",
+        "min_dp": 8,
+        "min_gq": 20,
+        "het_allele_id": "Ghd7-Het",
+        "sites": [
+          {
+            "site_id": "Ghd7_H1_9151200",
+            "chrom": "Chr7",
+            "pos": 9151200,
+            "ref": "T",
+            "alt": "C",
+            "region": "Promoter -1.1 kb"
+          },
+          {
+            "site_id": "Ghd7_H2_9153600",
+            "chrom": "Chr7",
+            "pos": 9153600,
+            "ref": "A",
+            "alt": "G",
+            "region": "Exon 1"
+          },
+          {
+            "site_id": "Ghd7_H3_9154850",
+            "chrom": "Chr7",
+            "pos": 9154850,
+            "ref": "G",
+            "alt": "A",
+            "region": "Exon 2"
+          }
+        ],
+        "haplotypes": [
+          {
+            "hap_id": "Hap1",
+            "signature": "TAG",
+            "allele_id": "Ghd7-Strong",
+            "note": "强功能广适高产单倍型"
+          },
+          {
+            "hap_id": "Hap2",
+            "signature": "CGA",
+            "allele_id": "Ghd7-Weak",
+            "note": "早熟弱功能单倍型"
+          }
+        ]
+      }
+    }
+  },
+  {
+    "gene_id": "SD1",
+    "symbol": "SD1 (OsGA20ox2)",
+    "msu_id": "LOC_Os01g66100",
+    "id_note": "MSU7 official locus",
+    "chrom": "Chr1",
+    "gene_start": 38382382,
+    "gene_end": 38385504,
+    "strand": "+",
+    "primary_trait": "PH",
+    "linked_traits": [
+      "PH"
+    ],
+    "mechanism_summary": "编码赤霉素合成关键酶GA20-氧化酶2；383-bp大片段缺失（绿色革命等位基因）降低赤霉素水平，显著降低株高并提高抗倒伏能力与收获指数。",
+    "alleles": [
+      {
+        "allele_id": "SD1-WT",
+        "label": "SD1-WT (高秆野生型 / REF)",
+        "short_label": "SD1-WT (Tall)",
+        "is_reference": true,
+        "color": "#64748b",
+        "trait_effects": [
+          {
+            "trait_id": "PH",
+            "trait_direction": "increase",
+            "breeding_value": "unfavourable",
+            "effect_note": "株高偏高（约 120-135 cm），高氮肥下易倒伏"
+          }
+        ],
+        "functional_note": "正常GA20ox2活性，节间伸长充分。"
+      },
+      {
+        "allele_id": "SD1-Del383",
+        "label": "SD1-Del383 (383-bp半矮秆缺失型 / PAV)",
+        "short_label": "SD1-Del383 (Semi-dwarf)",
+        "is_reference": false,
+        "color": "#0d9488",
+        "trait_effects": [
+          {
+            "trait_id": "PH",
+            "trait_direction": "decrease",
+            "breeding_value": "favourable",
+            "effect_note": "株高显著降低（约 -22 ~ -30 cm），耐肥抗倒伏"
+          }
+        ],
+        "functional_note": "Exon 1-2 383-bp结构缺失（PAV ≥50 bp），赤霉素合成减弱。"
+      },
+      {
+        "allele_id": "SD1-Het",
+        "label": "SD1-Het (杂合型)",
+        "short_label": "SD1-Het",
+        "is_reference": false,
+        "color": "#d97706",
+        "trait_effects": [
+          {
+            "trait_id": "PH",
+            "trait_direction": "increase",
+            "breeding_value": "context_dependent",
+            "effect_note": "半矮秆多为隐性，杂合株高偏高"
+          }
+        ],
+        "functional_note": "杂合携带，F2分离矮秆株。"
+      }
+    ],
+    "tiers": {
+      "causal_variant": {
+        "site_id": "SD1_PAV_38383150",
+        "chrom": "Chr1",
+        "pos": 38383150,
+        "ref": "REF_383BP",
+        "alt": "DEL_383BP",
+        "sv_len": 383,
+        "variant_class": "PAV (>=50 bp)",
+        "region": "CDS (Exon 1-2)",
+        "consequence": "structural_deletion (383-bp PAV)",
+        "min_dp": 8,
+        "min_gq": 20,
+        "gt_to_allele": {
+          "0/0": "SD1-WT",
+          "1/1": "SD1-Del383",
+          "0/1": "SD1-Het"
+        }
+      },
+      "locus_site": {
+        "site_id": "SD1_TAG_38384610",
+        "chrom": "Chr1",
+        "pos": 38384610,
+        "ref": "G",
+        "alt": "C",
+        "sv_len": 0,
+        "variant_class": "SNP",
+        "region": "Exon 3 (Tag SNP)",
+        "ld_r2": 0.92,
+        "min_dp": 8,
+        "min_gq": 20,
+        "gt_to_allele": {
+          "0/0": "SD1-WT",
+          "1/1": "SD1-Del383",
+          "0/1": "SD1-Het"
+        }
+      },
+      "haplotype": {
+        "block_id": "SD1_HAP_CDS_PRO2K",
+        "region": "CDS + Upstream 2 kb Promoter",
+        "min_dp": 8,
+        "min_gq": 20,
+        "het_allele_id": "SD1-Het",
+        "sites": [
+          {
+            "site_id": "SD1_H1_38381200",
+            "chrom": "Chr1",
+            "pos": 38381200,
+            "ref": "C",
+            "alt": "T",
+            "region": "Promoter -1.1 kb"
+          },
+          {
+            "site_id": "SD1_H2_38384100",
+            "chrom": "Chr1",
+            "pos": 38384100,
+            "ref": "A",
+            "alt": "G",
+            "region": "Intron 2"
+          },
+          {
+            "site_id": "SD1_H3_38385300",
+            "chrom": "Chr1",
+            "pos": 38385300,
+            "ref": "T",
+            "alt": "A",
+            "region": "Exon 3"
+          }
+        ],
+        "haplotypes": [
+          {
+            "hap_id": "Hap1",
+            "signature": "CAT",
+            "allele_id": "SD1-WT",
+            "note": "高秆野生单倍型"
+          },
+          {
+            "hap_id": "Hap2",
+            "signature": "TGA",
+            "allele_id": "SD1-Del383",
+            "note": "绿色革命半矮秆单倍型"
+          }
+        ]
+      }
+    }
+  }
+]

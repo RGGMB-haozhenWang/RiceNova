@@ -1,0 +1,30 @@
+{
+  "dataset_id": "ricenova_mock_private_v1",
+  "dataset_name": "RiceNova 虚拟私域育种群体 (开发演示版)",
+  "is_synthetic": true,
+  "reference_genome": "IRGSP-1.0 / MSU7",
+  "seed": 20261208,
+  "counts": {
+    "genes": 6,
+    "accessions": 120,
+    "named_parents": 8,
+    "traits": 6
+  },
+  "gene_ids": [
+    "GS3",
+    "GW5",
+    "Gn1a",
+    "IPA1",
+    "Ghd7",
+    "SD1"
+  ],
+  "trait_ids": [
+    "GL",
+    "GW",
+    "TGW",
+    "GNP",
+    "PH",
+    "HD"
+  ],
+  "disclaimer": "本数据集为开发重构专用的确定性模拟私域数据集，不代表真实实验室测序或田间表型记录。"
+}

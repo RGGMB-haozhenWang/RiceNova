@@ -1,8 +1,13 @@
 # Local sample data and report state
-/private/
+private/
 /inputs/
 **/bam_checks/
 *.bam
+*.sam
+*.sam.gz
+*.vcf.bgz
+*.gvcf
+*.gvcf.gz
 *.bai
 *.cram
 *.crai
@@ -32,12 +37,38 @@ __pycache__/
 .DS_Store
 ._*
 
-# Keep knowledge tables, all generated panels and input worksets local.
-/data/
-/261209QTNs/
+# Keep personal tables and runtime outputs local.
 *.tsv
 *.csv
 *.bed
 *.xlsx
 *.sqlite*
 *.db
+/reports/
+/results/
+/uploads/
+
+# Only these bundled reference tables and deterministic fixtures belong in Git.
+/data/*
+!/data/mock_private/
+/data/mock_private/*
+!/data/v21_kb/
+/data/v21_kb/*
+/261209QTNs/*
+!/261209QTNs/REPORT_180_vs_RiceNavi.md
+!/261209QTNs/defined_haplotypes_msu7.tsv
+!/261209QTNs/defined_qtns_msu7.bed
+!/261209QTNs/defined_qtns_msu7_en.txt
+!/261209QTNs/manifest.json
+!/data/mock_private/accessions.json
+!/data/mock_private/dataset_manifest.json
+!/data/mock_private/genes.json
+!/data/mock_private/genotypes.json
+!/data/mock_private/phenotypes.tsv
+!/data/ricenova_qtg_qtn_core37_msu7_en.manifest.json
+!/data/ricenova_qtg_qtn_core37_msu7_en.txt
+!/data/v21_kb/manifest.json
+!/data/v21_kb/riceflux_v21_effect_sizes.tsv
+!/data/v21_kb/riceflux_v21_gene_index.tsv
+!/data/v21_kb/riceflux_v21_haplotype_effects.tsv
+!/data/v21_kb/riceflux_v21_qtn_prior_table.tsv

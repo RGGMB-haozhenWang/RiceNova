@@ -2,33 +2,22 @@
 
 在同一个内网工作台查水稻基因的文献证据、核对 BED 定义、筛选模拟材料、查看单份测序报告。Python 3.9+ 标准库提供 CLI 和 HTTP 服务，浏览器直接加载 HTML、CSS、原生 JavaScript 和内联 SVG。无需数据库、Node、npm、外部字体或在线服务。应用没有登录或访问认证，请仅在受信网络使用。
 
-## 首次使用源码版
+## 克隆后直接启动
 
-仓库只提供代码、前端资源、测试和部署模板。知识表、分型面板、样本文件和体检记录在本地单独管理。
-
-在仓库根目录运行以下命令即可生成确定性模拟数据并查看一份示例报告，无需外部数据或网络。
+本地演示只需 Python 3.9 或更新版本，无需安装第三方 Python 包、生成模拟数据或另外下载知识表。
 
 ```sh
-python3 -B cli.py generate-mock
-python3 -B cli.py parent-report --sample RN-P01 --format md
-```
-
-## 启动完整工作台
-
-使用已获授权的 V3 数据副本，在仓库根目录放置下列文件。请保留原始文件字节和清单。完整工作台、知识库查询和完整测试套件依赖这些输入。
-
-- `261209QTNs/` 包含 MSU7 定义、BED、单倍型、核查报告及 manifest.json。
-- `data/v21_kb/` 包含 V2.1 的四张 TSV 表及 manifest.json。
-- `data/ricenova_qtg_qtn_core37_msu7_en.txt` 和 `data/ricenova_qtg_qtn_core37_msu7_en.manifest.json` 提供补充区间。
-- `data/mock_private/` 由上述 generate-mock 命令生成。模拟结果仅供验证流程。
-
-```sh
-./deploy/start_local.sh
-# 或
+git clone https://github.com/RGGMB-haozhenWang/RiceNova.git
+cd RiceNova
 python3 cli.py serve --host 127.0.0.1 --port 8650
 ```
 
-打开 [本机工作台](http://127.0.0.1:8650/)。Linux 部署、单次同步和备份见[部署手册](deploy/DEPLOY.md)。
+打开 [本机工作台](http://127.0.0.1:8650/)。macOS 和 Linux 也可在仓库根目录运行 `./deploy/start_local.sh`。若端口已占用，可改用 `python3 cli.py serve --host 127.0.0.1 --port 8651`，并打开相同端口。按 Ctrl+C 停止服务。
+
+- 仓库包含 [V2.1 知识表](data/v21_kb/manifest.json)、[261209QTNs 位点和单倍型定义](261209QTNs/manifest.json) 及 [Core37 补充表](data/ricenova_qtg_qtn_core37_msu7_en.manifest.json)。
+- [mock_private](data/mock_private/dataset_manifest.json) 为固定种子生成的 120 份模拟材料。运行 `python3 cli.py generate-mock` 可核对这批文件。模拟面板仅供演示。
+- 真实样本、原始测序文件和个人体检记录不随仓库分发。请将个人输入保存在仓库外，运行状态默认写入已忽略的 `private/`。不要用个人数据覆盖已跟踪的模拟文件。
+- 直接从 BAM 分型另需 samtools、bcftools、已建索引的 BAM 和相应的 MSU7 参考序列。可选模型与内网服务配置见[部署手册](deploy/DEPLOY.md)。
 
 ## 四个入口
 
@@ -39,7 +28,7 @@ python3 cli.py serve --host 127.0.0.1 --port 8650
 
 ## 两套独立证据
 
-本地 V2.1 清单 `data/v21_kb/manifest.json` 记录 2026-12-16 源路径、字节数、SHA-256、列名和计数。4,013 条 17 列先验中有 3 个 Function 字段含换行。读取时按 TSV 引号规则解析，在内存中替换换行。单倍型效应和效应量表各 2,137 条，同一证据不可重复计数。有记录不等于有定量效应。
+[V2.1 清单](data/v21_kb/manifest.json) 记录 2026-12-16 源路径、字节数、SHA-256、列名和计数。4,013 条 17 列先验中有 3 个 Function 字段含换行。读取时按 TSV 引号规则解析，在内存中替换换行。单倍型效应和效应量表各 2,137 条，同一证据不可重复计数。有记录不等于有定量效应。
 
 | 文献层级 | 基因数 | 含义 |
 |---|---:|---|
@@ -50,7 +39,7 @@ python3 cli.py serve --host 127.0.0.1 --port 8650
 
 1,207 个基因按登记的 MSU 或 RAP 编号关联 261209QTNs 的 158 个基因。符号只作查询别名，重名时使用编号。OsNPF6.1 为 T1，当前 BED 未收录。DNR1 为 T2，有精确区间。两个例子都不能据此判断一份材料的携带状态。
 
-本地 MSU7 清单 `261209QTNs/manifest.json` 记录 830 个 FASTA 已核验位点，含 789 个 SNP、32 个 InDel 和 9 个 PAV。应用校验发布文件哈希、跨表行对应与完整 REF 长度，沿用清单的 FASTA 核验。TXT 坐标从 1 起算，BED 使用零基半开区间，start = pos − 1，end − start = len(REF_full)。缩写长序列按标注完整长度核验。另有 111 个单倍型定义，按 26 个区块判型。Core37 补充区间不计入精确位点。
+[MSU7 清单](261209QTNs/manifest.json) 记录 830 个 FASTA 已核验位点，含 789 个 SNP、32 个 InDel 和 9 个 PAV。应用校验发布文件哈希、跨表行对应与完整 REF 长度，沿用清单的 FASTA 核验。TXT 坐标从 1 起算，BED 使用零基半开区间，start = pos − 1，end − start = len(REF_full)。缩写长序列按标注完整长度核验。另有 111 个单倍型定义，按 26 个区块判型。Core37 补充区间不计入精确位点。
 
 | 个体分型 | 来源 | 含义 |
 |---|---|---|

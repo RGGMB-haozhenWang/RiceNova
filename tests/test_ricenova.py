@@ -807,8 +807,8 @@ class TestV3(unittest.TestCase):
         expected = {
             "261209QTNs/defined_haplotypes_msu7.tsv": "2aec63f9e6bf0abcb45e1792de6bf306357863c53b26b1596a205c881a91781e",
             "261209QTNs/defined_qtns_msu7_en.txt": "254d1fdf0ee64e7d73dbec90531c0b9e8f4cd5191f5ee5266492e981b168e142",
-            "261209QTNs/manifest.json": "be319a6fa015a5460a2eaae96c44c43c9867522053b09ecf922cd730e1aaaf59",
-            "261209QTNs/REPORT_180_vs_RiceNavi.md": "81fe02f1109caecb822d0c63466e3855579ec22ef3dfa827b7633a8090c444ea",
+            "261209QTNs/manifest.json": "89b9a66e0b22756b104f5640cd60047f555284305f6bd2a97bcf1b5ebf36ec7b",
+            "261209QTNs/REPORT_180_vs_RiceNavi.md": "e22564bfa6127d72dab0101a5605385b1158d7f203ef4f5cb8cbf6daaa5ce1df",
             "261209QTNs/defined_qtns_msu7.bed": "c60f6988365fb034a6bcf234341feadbccf2a14d2e682c6a794e0a61896a699a",
             "data/mock_private/accessions.json": "ae85192d4445b60766e00966ce4a11af43457749a9212fdff6bebb529fc388c2",
             "data/mock_private/phenotypes.tsv": "eddfb7894177ba01013b9bdf3666f33ef8be0f2ecf10ce1e34aa0af2bb25f0ff",
